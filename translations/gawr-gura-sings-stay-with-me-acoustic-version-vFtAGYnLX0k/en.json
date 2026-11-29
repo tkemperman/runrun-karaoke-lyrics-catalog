@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 4,
+  "schemaVersion": 5,
   "videoId": "vFtAGYnLX0k",
   "videoUrl": "https://www.youtube.com/watch?v=vFtAGYnLX0k",
   "videoTitle": "Gawr Gura sings Stay With Me (Acoustic Version)",
@@ -10,13 +10,7 @@
   "offset": 0,
   "furiganaEnabled": true,
   "display": {
-    "fontSize": 30,
-    "position": 13,
-    "translationFontSize": 23,
-    "translationPosition": 8,
-    "showOriginal": true,
-    "showTranslation": true,
-    "showNext": false
+    "sweepColor": "#f472b6"
   },
   "source": {
     "provider": "audioshake",
@@ -52,6 +46,43 @@
           "あなたはあなたと",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "私",
+          "start": 13.72,
+          "end": 14.32
+        },
+        {
+          "text": "は",
+          "start": 14.48,
+          "end": 14.6
+        },
+        {
+          "text": "私 ",
+          "start": 14.92,
+          "end": 15.6
+        },
+        {
+          "text": "あなた",
+          "start": 16.18,
+          "end": 16.78
+        },
+        {
+          "text": "は",
+          "start": 16.9,
+          "end": 17
+        },
+        {
+          "text": "あなた",
+          "start": 17.38,
+          "end": 17.98
+        },
+        {
+          "text": "と",
+          "start": 18.22,
+          "end": 18.38
+        }
       ]
     },
     {
@@ -91,12 +122,44 @@
           "もするわ",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "昨夜",
+          "start": 23.3,
+          "end": 23.82
+        },
+        {
+          "text": "言ってた ",
+          "start": 24.26,
+          "end": 25.18
+        },
+        {
+          "text": "そんな",
+          "start": 25.62,
+          "end": 26.26
+        },
+        {
+          "text": "気",
+          "start": 26.44,
+          "end": 26.58
+        },
+        {
+          "text": "も",
+          "start": 26.86,
+          "end": 26.98
+        },
+        {
+          "text": "するわ",
+          "start": 27.14,
+          "end": 27.98
+        }
       ]
     },
     {
       "id": "3f79cfbb-32f2-4164-87af-3b13a20e1b7a",
       "text": "グレイのジャケットに",
-      "start": 32.920026486988846,
+      "start": 32.86,
       "end": 35.54005692379182,
       "translations": {
         "en": "On your gray jacket,"
@@ -106,12 +169,34 @@
           "グレイのジャケットに",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "グレイ",
+          "start": 32.86,
+          "end": 33.56
+        },
+        {
+          "text": "の",
+          "start": 33.76,
+          "end": 33.88
+        },
+        {
+          "text": "ジャケット",
+          "start": 34.18,
+          "end": 35.08
+        },
+        {
+          "text": "に",
+          "start": 35.4,
+          "end": 35.54
+        }
       ]
     },
     {
       "id": "5181fcd3-359f-4c14-96e9-b435e92c030c",
       "text": "見覚えがあるコーヒーのしみ",
-      "start": 36.860001197318006,
+      "start": 36.8,
       "end": 41.12005220306513,
       "translations": {
         "en": "there's a coffee stain I recognize."
@@ -125,12 +210,44 @@
           "えがあるコーヒーのしみ",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "見覚え",
+          "start": 36.8,
+          "end": 37.82
+        },
+        {
+          "text": "が",
+          "start": 37.98,
+          "end": 38.1
+        },
+        {
+          "text": "ある",
+          "start": 38.26,
+          "end": 38.56
+        },
+        {
+          "text": "コーヒー",
+          "start": 39.24,
+          "end": 40.2
+        },
+        {
+          "text": "の",
+          "start": 40.38,
+          "end": 40.48
+        },
+        {
+          "text": "しみ",
+          "start": 40.64,
+          "end": 41.12
+        }
       ]
     },
     {
       "id": "bf516067-f366-47fd-9539-694fb9eb8e86",
       "text": "相変わらずなのね",
-      "start": 42.58000237341772,
+      "start": 42.56,
       "end": 45.180053797468354,
       "translations": {
         "en": "You're still the same, aren't you?"
@@ -144,12 +261,24 @@
           "わらずなのね",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "相変わらず",
+          "start": 42.56,
+          "end": 44.1
+        },
+        {
+          "text": "なのね",
+          "start": 44.28,
+          "end": 45.18
+        }
       ]
     },
     {
       "id": "961ba7a2-906f-4032-b166-d6be58544ff1",
       "text": "ショーウィンドウに二人映れば",
-      "start": 46.460001041666665,
+      "start": 46.36,
       "end": 52.34006229166667,
       "translations": {
         "en": "When the two of us are reflected in a shop window,"
@@ -171,12 +300,34 @@
           "れば",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "ショーウィンドウ",
+          "start": 46.36,
+          "end": 47.92
+        },
+        {
+          "text": "に",
+          "start": 48.06,
+          "end": 48.2
+        },
+        {
+          "text": "二人",
+          "start": 48.82,
+          "end": 49.5
+        },
+        {
+          "text": "映れば",
+          "start": 49.78,
+          "end": 50.58
+        }
       ]
     },
     {
       "id": "56acb82e-9b08-49b6-8e69-af419d4180c8",
       "text": "Stay with me",
-      "start": 54.86000405092592,
+      "start": 54.74,
       "end": 55.56002430555555,
       "translations": {
         "en": ""
@@ -186,6 +337,23 @@
           "Stay with me",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "Stay ",
+          "start": 54.74,
+          "end": 55.06
+        },
+        {
+          "text": "with ",
+          "start": 55.14,
+          "end": 55.38
+        },
+        {
+          "text": "me",
+          "start": 55.44,
+          "end": 55.54
+        }
       ]
     },
     {
@@ -217,11 +385,11 @@
     },
     {
       "id": "3c7b0494-6267-4070-8da7-f6bcbf4f0be8",
-      "text": "帰れないデートなった",
-      "start": 62.36000152439025,
+      "text": "帰らないでと泣いた",
+      "start": 62.27,
       "end": 67.14006224593496,
       "translations": {
-        "en": "our date became one from which we couldn't go home."
+        "en": "I cried, “Don't go.”"
       },
       "furigana": [
         [
@@ -229,15 +397,40 @@
           "かえ"
         ],
         [
-          "れないデートなった",
+          "らないでと",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いた",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "帰らないで",
+          "start": 62.27,
+          "end": 63.89
+        },
+        {
+          "text": "と",
+          "start": 64.21,
+          "end": 64.33
+        },
+        {
+          "text": "泣いた",
+          "start": 64.67,
+          "end": 65.59
+        }
       ]
     },
     {
       "id": "8cf6272c-6390-417e-9785-328becb34574",
       "text": "あの季節が今目の前",
-      "start": 69.34000190217391,
+      "start": 69.3,
       "end": 73.32005597826087,
       "translations": {
         "en": "That season is right before my eyes now."
@@ -263,12 +456,39 @@
           "目の前",
           "めのまえ"
         ]
+      ],
+      "sweep": [
+        {
+          "text": "あの",
+          "start": 69.3,
+          "end": 69.58
+        },
+        {
+          "text": "季節",
+          "start": 69.74,
+          "end": 70.44
+        },
+        {
+          "text": "が",
+          "start": 70.66,
+          "end": 70.8
+        },
+        {
+          "text": "今",
+          "start": 71.66,
+          "end": 71.96
+        },
+        {
+          "text": "目の前",
+          "start": 72.16,
+          "end": 73.22
+        }
       ]
     },
     {
       "id": "156c5891-77f3-4b1d-b632-71167d74f0d8",
       "text": "Stay with me",
-      "start": 73.98000353773585,
+      "start": 73.89,
       "end": 74.74002594339622,
       "translations": {
         "en": ""
@@ -278,12 +498,29 @@
           "Stay with me",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "Stay ",
+          "start": 73.89,
+          "end": 74.21
+        },
+        {
+          "text": "with ",
+          "start": 74.31,
+          "end": 74.53
+        },
+        {
+          "text": "me",
+          "start": 74.59,
+          "end": 74.71
+        }
       ]
     },
     {
       "id": "751b311a-9a7c-4d27-8d6f-a2121fd24928",
       "text": "口ぐせを言いながら",
-      "start": 76.78000193298969,
+      "start": 76.7,
       "end": 80.52006217783504,
       "translations": {
         "en": "As you say your familiar phrase,"
@@ -305,12 +542,29 @@
           "いながら",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "口ぐせ",
+          "start": 76.7,
+          "end": 77.72
+        },
+        {
+          "text": "を",
+          "start": 77.96,
+          "end": 77.98
+        },
+        {
+          "text": "言いながら",
+          "start": 78.28,
+          "end": 79.34
+        }
       ]
     },
     {
       "id": "ced8feda-db16-423a-b20f-25754bf0d74e",
       "text": "二人の時を抱いて",
-      "start": 81.58000162337662,
+      "start": 81.49,
       "end": 84.96004734848484,
       "translations": {
         "en": "embracing the time we shared,"
@@ -340,12 +594,39 @@
           "いて",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "二人",
+          "start": 81.49,
+          "end": 82.23
+        },
+        {
+          "text": "の",
+          "start": 82.39,
+          "end": 82.51
+        },
+        {
+          "text": "時",
+          "start": 82.67,
+          "end": 83.11
+        },
+        {
+          "text": "を",
+          "start": 83.55,
+          "end": 83.57
+        },
+        {
+          "text": "抱いて",
+          "start": 83.87,
+          "end": 84.93
+        }
       ]
     },
     {
       "id": "69f3ad7e-3624-4832-a421-c528be67ffbf",
       "text": "まだ忘れず大事にしていた",
-      "start": 88.48000125,
+      "start": 88.4,
       "end": 94.34006229166667,
       "translations": {
         "en": "I still hadn't forgotten it; I cherished it."
@@ -371,12 +652,39 @@
           "にしていた",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "まだ",
+          "start": 88.4,
+          "end": 88.76
+        },
+        {
+          "text": "忘れず",
+          "start": 88.98,
+          "end": 90
+        },
+        {
+          "text": "大事",
+          "start": 90.76,
+          "end": 91.48
+        },
+        {
+          "text": "に",
+          "start": 91.7,
+          "end": 91.8
+        },
+        {
+          "text": "していた",
+          "start": 91.94,
+          "end": 93.6
+        }
       ]
     },
     {
       "id": "aecb5bab-3cb9-4bf7-aa08-363cc40732e1",
       "text": "恋と愛とは違うものだよと",
-      "start": 99.00000134892086,
+      "start": 98.92,
       "end": 103.56005260791366,
       "translations": {
         "en": "That infatuation and love are different things,"
@@ -406,6 +714,48 @@
           "うものだよと",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "恋",
+          "start": 98.92,
+          "end": 99.28
+        },
+        {
+          "text": "と",
+          "start": 99.36,
+          "end": 99.46
+        },
+        {
+          "text": "愛",
+          "start": 99.86,
+          "end": 100.2
+        },
+        {
+          "text": "とは",
+          "start": 100.38,
+          "end": 100.82
+        },
+        {
+          "text": "違う",
+          "start": 101.26,
+          "end": 101.92
+        },
+        {
+          "text": "もの",
+          "start": 102.06,
+          "end": 102.62
+        },
+        {
+          "text": "だよ",
+          "start": 102.8,
+          "end": 103.18
+        },
+        {
+          "text": "と",
+          "start": 103.4,
+          "end": 103.54
+        }
       ]
     },
     {
@@ -445,12 +795,44 @@
           "もするわ",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "昨夜",
+          "start": 108.48,
+          "end": 109.04
+        },
+        {
+          "text": "言われた ",
+          "start": 109.48,
+          "end": 110.42
+        },
+        {
+          "text": "そんな",
+          "start": 110.82,
+          "end": 111.44
+        },
+        {
+          "text": "気",
+          "start": 111.62,
+          "end": 111.78
+        },
+        {
+          "text": "も",
+          "start": 112.06,
+          "end": 112.16
+        },
+        {
+          "text": "するわ",
+          "start": 112.34,
+          "end": 113.12
+        }
       ]
     },
     {
       "id": "59853117-7e6e-4684-8222-1d3649eb56e1",
       "text": "二度目の冬が来て",
-      "start": 118.16000215517242,
+      "start": 118.06,
       "end": 120.96005244252873,
       "translations": {
         "en": "The second winter came,"
@@ -480,12 +862,39 @@
           "て",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "二度目",
+          "start": 118.06,
+          "end": 118.78
+        },
+        {
+          "text": "の",
+          "start": 118.96,
+          "end": 119.1
+        },
+        {
+          "text": "冬",
+          "start": 119.3,
+          "end": 119.7
+        },
+        {
+          "text": "が",
+          "start": 119.84,
+          "end": 119.94
+        },
+        {
+          "text": "来て",
+          "start": 120.16,
+          "end": 120.92
+        }
       ]
     },
     {
       "id": "c58ba9a8-3ce4-4b63-b9f9-7599f7677852",
       "text": "離れていったあなたの心",
-      "start": 122.1000016762452,
+      "start": 122.01,
       "end": 127.16006226053639,
       "translations": {
         "en": "and your heart drifted away."
@@ -503,12 +912,39 @@
           "心",
           "こころ"
         ]
+      ],
+      "sweep": [
+        {
+          "text": "離れて",
+          "start": 122.01,
+          "end": 122.99
+        },
+        {
+          "text": "いった",
+          "start": 123.29,
+          "end": 123.79
+        },
+        {
+          "text": "あなた",
+          "start": 124.47,
+          "end": 125.07
+        },
+        {
+          "text": "の",
+          "start": 125.29,
+          "end": 125.41
+        },
+        {
+          "text": "心",
+          "start": 125.59,
+          "end": 126.19
+        }
       ]
     },
     {
       "id": "7dbb0ac5-addf-473d-82fe-b9b479c6fd29",
       "text": "振り返ればいつも",
-      "start": 127.78000235849056,
+      "start": 127.69,
       "end": 130.4800554245283,
       "translations": {
         "en": "Whenever I looked back,"
@@ -530,6 +966,18 @@
           "ればいつも",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "振り返れば",
+          "start": 127.69,
+          "end": 129.33
+        },
+        {
+          "text": "いつも",
+          "start": 129.57,
+          "end": 130.45
+        }
       ]
     },
     {
@@ -558,7 +1006,7 @@
     {
       "id": "edec6fe6-d18d-433e-bde4-b992e1b39a7a",
       "text": "Stay with me",
-      "start": 140.08000420673076,
+      "start": 139.96,
       "end": 140.78002524038462,
       "translations": {
         "en": ""
@@ -568,6 +1016,23 @@
           "Stay with me",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "Stay ",
+          "start": 139.96,
+          "end": 140.24
+        },
+        {
+          "text": "with ",
+          "start": 140.34,
+          "end": 140.6
+        },
+        {
+          "text": "me",
+          "start": 140.64,
+          "end": 140.76
+        }
       ]
     },
     {
@@ -599,11 +1064,11 @@
     },
     {
       "id": "5cdd6571-8e53-49e1-854d-09e76034c9bb",
-      "text": "帰れないデートなった",
-      "start": 147.5800013354701,
+      "text": "帰らないでと泣いた",
+      "start": 147.49,
       "end": 152.14006223290596,
       "translations": {
-        "en": "our date became one from which we couldn't go home."
+        "en": "I cried, “Don't go.”"
       },
       "furigana": [
         [
@@ -611,16 +1076,41 @@
           "かえ"
         ],
         [
-          "れないデートなった",
+          "らないでと",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いた",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "帰らないで",
+          "start": 147.49,
+          "end": 149.09
+        },
+        {
+          "text": "と",
+          "start": 149.41,
+          "end": 149.51
+        },
+        {
+          "text": "泣いた",
+          "start": 149.87,
+          "end": 150.91
+        }
       ]
     },
     {
       "id": "2b828c65-9418-490a-b4b4-153344b82879",
       "text": "あの季節が今目の前",
-      "start": 154.50000162337662,
-      "end": 158.28005275974024,
+      "start": 154.46,
+      "end": 158.4,
       "translations": {
         "en": "That season is right before my eyes now."
       },
@@ -645,12 +1135,39 @@
           "目の前",
           "めのまえ"
         ]
+      ],
+      "sweep": [
+        {
+          "text": "あの",
+          "start": 154.46,
+          "end": 154.78
+        },
+        {
+          "text": "季節",
+          "start": 154.96,
+          "end": 155.68
+        },
+        {
+          "text": "が",
+          "start": 155.88,
+          "end": 156
+        },
+        {
+          "text": "今",
+          "start": 156.84,
+          "end": 157.16
+        },
+        {
+          "text": "目の前",
+          "start": 157.38,
+          "end": 158.4
+        }
       ]
     },
     {
       "id": "81087f2b-1fce-4730-87be-6d3a1b041de3",
       "text": "Stay with me",
-      "start": 159.2000038377193,
+      "start": 159.06,
       "end": 159.94002412280702,
       "translations": {
         "en": ""
@@ -660,12 +1177,29 @@
           "Stay with me",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "Stay ",
+          "start": 159.06,
+          "end": 159.4
+        },
+        {
+          "text": "with ",
+          "start": 159.5,
+          "end": 159.74
+        },
+        {
+          "text": "me",
+          "start": 159.8,
+          "end": 159.92
+        }
       ]
     },
     {
       "id": "2cb34ec2-d635-4e14-a3cc-857e8f8f66d5",
       "text": "口ぐせを言いながら",
-      "start": 161.9800017281106,
+      "start": 161.9,
       "end": 166.18006221198158,
       "translations": {
         "en": "As you say your familiar phrase,"
@@ -687,12 +1221,29 @@
           "いながら",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "口ぐせ",
+          "start": 161.9,
+          "end": 162.9
+        },
+        {
+          "text": "を",
+          "start": 163.18,
+          "end": 163.2
+        },
+        {
+          "text": "言いながら",
+          "start": 163.5,
+          "end": 164.6
+        }
       ]
     },
     {
       "id": "45d6756f-5412-4898-95c1-0fbbdf737be9",
       "text": "二人の時を抱いて",
-      "start": 166.74000184599154,
+      "start": 166.64,
       "end": 170.28004852320674,
       "translations": {
         "en": "embracing the time we shared,"
@@ -722,12 +1273,39 @@
           "いて",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "二人",
+          "start": 166.64,
+          "end": 167.4
+        },
+        {
+          "text": "の",
+          "start": 167.54,
+          "end": 167.68
+        },
+        {
+          "text": "時",
+          "start": 167.86,
+          "end": 168.48
+        },
+        {
+          "text": "を",
+          "start": 168.86,
+          "end": 168.88
+        },
+        {
+          "text": "抱いて",
+          "start": 169.14,
+          "end": 170.26
+        }
       ]
     },
     {
       "id": "98c4cdfd-b501-41e8-9ce3-eb39f4269d04",
       "text": "まだ忘れず温めてた",
-      "start": 173.6600016163793,
+      "start": 173.58,
       "end": 177.6400552262931,
       "translations": {
         "en": "I still hadn't forgotten it; I kept it warm."
@@ -753,12 +1331,29 @@
           "めてた",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "まだ",
+          "start": 173.58,
+          "end": 173.96
+        },
+        {
+          "text": "忘れず",
+          "start": 174.16,
+          "end": 175.22
+        },
+        {
+          "text": "温めてた",
+          "start": 176.04,
+          "end": 177.6
+        }
       ]
     },
     {
       "id": "035cd3ca-4d06-460f-8ab6-02b58a31d441",
       "text": "まだ忘れず大事にしていた",
-      "start": 178.46000120967742,
+      "start": 178.35,
       "end": 184.5200622983871,
       "translations": {
         "en": "I still hadn't forgotten it; I cherished it."
@@ -784,6 +1379,33 @@
           "にしていた",
           null
         ]
+      ],
+      "sweep": [
+        {
+          "text": "まだ",
+          "start": 178.35,
+          "end": 178.79
+        },
+        {
+          "text": "忘れず",
+          "start": 178.99,
+          "end": 180.05
+        },
+        {
+          "text": "大事",
+          "start": 180.83,
+          "end": 181.55
+        },
+        {
+          "text": "に",
+          "start": 181.71,
+          "end": 181.81
+        },
+        {
+          "text": "していた",
+          "start": 181.97,
+          "end": 183.67
+        }
       ]
     }
   ]
