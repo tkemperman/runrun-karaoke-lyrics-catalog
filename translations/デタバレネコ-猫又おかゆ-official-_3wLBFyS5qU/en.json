@@ -1,0 +1,1848 @@
+{
+  "schemaVersion": 5,
+  "videoId": "_3wLBFyS5qU",
+  "videoUrl": "https://www.youtube.com/watch?v=_3wLBFyS5qU",
+  "videoTitle": "デタバレネコ / 猫又おかゆ(official)",
+  "title": "YouTube",
+  "artist": "",
+  "originalLanguage": "ja",
+  "translationLanguage": "en",
+  "offset": 0,
+  "furiganaEnabled": true,
+  "display": {
+    "sweepColor": "#f472b6"
+  },
+  "source": null,
+  "blocks": [
+    {
+      "id": "detabare-001",
+      "text": "酸いも甘いも全部噛む！あれれ",
+      "start": 9.16,
+      "end": 11.06,
+      "translations": {
+        "en": "I chew through it all, sour and sweet! Huh?"
+      },
+      "furigana": [
+        [
+          "酸いも",
+          "すいも"
+        ],
+        [
+          "甘いも",
+          "あまいも"
+        ],
+        [
+          "全部",
+          "ぜんぶ"
+        ],
+        [
+          "噛む！",
+          "かむ"
+        ],
+        [
+          "あれれ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "酸いも",
+          "start": 9.16,
+          "end": 9.5
+        },
+        {
+          "text": "甘いも",
+          "start": 9.6,
+          "end": 9.98
+        },
+        {
+          "text": "全部",
+          "start": 10.02,
+          "end": 10.32
+        },
+        {
+          "text": "噛む！",
+          "start": 10.38,
+          "end": 10.56
+        },
+        {
+          "text": "あれれ",
+          "start": 10.66,
+          "end": 10.96
+        }
+      ]
+    },
+    {
+      "id": "detabare-002",
+      "text": "地味な苦みに 面食らう",
+      "start": 11.06,
+      "end": 12.68,
+      "translations": {
+        "en": "The subtle bitterness catches me off guard."
+      },
+      "furigana": [
+        [
+          "地味な",
+          "じみな"
+        ],
+        [
+          "苦みに ",
+          "にがみに"
+        ],
+        [
+          "面食らう",
+          "めんくらう"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "地味な",
+          "start": 11.06,
+          "end": 11.38
+        },
+        {
+          "text": "苦みに ",
+          "start": 11.44,
+          "end": 11.82
+        },
+        {
+          "text": "面食らう",
+          "start": 11.86,
+          "end": 12.5
+        }
+      ]
+    },
+    {
+      "id": "detabare-003",
+      "text": "気づけば何も選べなくなって",
+      "start": 12.88,
+      "end": 16.2,
+      "translations": {
+        "en": "Before I knew it, I could no longer choose anything."
+      },
+      "furigana": [
+        [
+          "気づけば",
+          "きづけば"
+        ],
+        [
+          "何も",
+          "なにも"
+        ],
+        [
+          "選べなく",
+          "えらべなく"
+        ],
+        [
+          "なって",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "気づけば",
+          "start": 12.88,
+          "end": 13.78
+        },
+        {
+          "text": "何も",
+          "start": 13.84,
+          "end": 14.4
+        },
+        {
+          "text": "選べなく",
+          "start": 14.72,
+          "end": 15.52
+        },
+        {
+          "text": "なって",
+          "start": 15.68,
+          "end": 16.02
+        }
+      ]
+    },
+    {
+      "id": "detabare-004",
+      "text": "僕らは大人になったんだ",
+      "start": 16.58,
+      "end": 18.14,
+      "translations": {
+        "en": "We had grown into adults."
+      },
+      "furigana": [
+        [
+          "僕らは",
+          "ぼくらは"
+        ],
+        [
+          "大人に",
+          "おとなに"
+        ],
+        [
+          "なったんだ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "僕らは",
+          "start": 16.58,
+          "end": 16.98
+        },
+        {
+          "text": "大人に",
+          "start": 17.02,
+          "end": 17.38
+        },
+        {
+          "text": "なったんだ",
+          "start": 17.4,
+          "end": 17.96
+        }
+      ]
+    },
+    {
+      "id": "detabare-005",
+      "text": "被害者ヅラは違ったか",
+      "start": 18.44,
+      "end": 20.14,
+      "translations": {
+        "en": "Was I wrong to play the victim?"
+      },
+      "furigana": [
+        [
+          "被害者ヅラは",
+          "ひがいしゃづらは"
+        ],
+        [
+          "違ったか",
+          "ちがったか"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "被害者ヅラは",
+          "start": 18.44,
+          "end": 19.22
+        },
+        {
+          "text": "違ったか",
+          "start": 19.28,
+          "end": 19.96
+        }
+      ]
+    },
+    {
+      "id": "detabare-006",
+      "text": "取り戻そうよ 奪還だ！",
+      "start": 20.3,
+      "end": 23.12,
+      "translations": {
+        "en": "Let’s take it back—reclaim it!"
+      },
+      "furigana": [
+        [
+          "取り戻そうよ ",
+          "とりもどそうよ"
+        ],
+        [
+          "奪還だ！",
+          "だっかんだ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "取り戻そうよ ",
+          "start": 20.3,
+          "end": 21.78
+        },
+        {
+          "text": "奪還だ！",
+          "start": 22.14,
+          "end": 22.94
+        }
+      ]
+    },
+    {
+      "id": "detabare-007",
+      "text": "右見て 左見て",
+      "start": 24,
+      "end": 25.56,
+      "translations": {
+        "en": "Look right, look left."
+      },
+      "furigana": [
+        [
+          "右見て ",
+          "みぎみて"
+        ],
+        [
+          "左見て",
+          "ひだりみて"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "右見て ",
+          "start": 24,
+          "end": 24.46
+        },
+        {
+          "text": "左見て",
+          "start": 24.84,
+          "end": 25.38
+        }
+      ]
+    },
+    {
+      "id": "detabare-008",
+      "text": "3回回って にゃんにゃんにゃん",
+      "start": 25.8,
+      "end": 27.64,
+      "translations": {
+        "en": "Turn around three times—meow, meow, meow!"
+      },
+      "furigana": [
+        [
+          "3回",
+          "さんかい"
+        ],
+        [
+          "回って ",
+          "まわって"
+        ],
+        [
+          "にゃん",
+          null
+        ],
+        [
+          "にゃん",
+          null
+        ],
+        [
+          "にゃん",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "detabare-009",
+      "text": "右見て 左見て",
+      "start": 27.7,
+      "end": 29.24,
+      "translations": {
+        "en": "Look right, look left."
+      },
+      "furigana": [
+        [
+          "右見て ",
+          "みぎみて"
+        ],
+        [
+          "左見て",
+          "ひだりみて"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "右見て ",
+          "start": 27.7,
+          "end": 28.14
+        },
+        {
+          "text": "左見て",
+          "start": 28.54,
+          "end": 29.06
+        }
+      ]
+    },
+    {
+      "id": "detabare-010",
+      "text": "3回回って にゃんにゃんにゃん",
+      "start": 29.5,
+      "end": 31.38,
+      "translations": {
+        "en": "Turn around three times—meow, meow, meow!"
+      },
+      "furigana": [
+        [
+          "3回",
+          "さんかい"
+        ],
+        [
+          "回って ",
+          "まわって"
+        ],
+        [
+          "にゃん",
+          null
+        ],
+        [
+          "にゃん",
+          null
+        ],
+        [
+          "にゃん",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "detabare-011",
+      "text": "全部自分で選んできた",
+      "start": 31.38,
+      "end": 33.04,
+      "translations": {
+        "en": "I made all those choices myself."
+      },
+      "furigana": [
+        [
+          "全部",
+          "ぜんぶ"
+        ],
+        [
+          "自分で",
+          "じぶんで"
+        ],
+        [
+          "選んできた",
+          "えらんできた"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "全部",
+          "start": 31.38,
+          "end": 31.68
+        },
+        {
+          "text": "自分で",
+          "start": 31.74,
+          "end": 32.18
+        },
+        {
+          "text": "選んできた",
+          "start": 32.2,
+          "end": 32.86
+        }
+      ]
+    },
+    {
+      "id": "detabare-012",
+      "text": "全部自分で決めたんだ",
+      "start": 33.22,
+      "end": 34.88,
+      "translations": {
+        "en": "I decided it all myself."
+      },
+      "furigana": [
+        [
+          "全部",
+          "ぜんぶ"
+        ],
+        [
+          "自分で",
+          "じぶんで"
+        ],
+        [
+          "決めたんだ",
+          "きめたんだ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "全部",
+          "start": 33.22,
+          "end": 33.52
+        },
+        {
+          "text": "自分で",
+          "start": 33.56,
+          "end": 33.94
+        },
+        {
+          "text": "決めたんだ",
+          "start": 33.98,
+          "end": 34.7
+        }
+      ]
+    },
+    {
+      "id": "detabare-013",
+      "text": "後付けだけどね 糊代",
+      "start": 35.12,
+      "end": 38,
+      "translations": {
+        "en": "Though that’s an afterthought—a margin to hold it together."
+      },
+      "furigana": [
+        [
+          "後付け",
+          "あとづけ"
+        ],
+        [
+          "だけどね ",
+          null
+        ],
+        [
+          "糊代",
+          "のりしろ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "後付け",
+          "start": 35.12,
+          "end": 35.82
+        },
+        {
+          "text": "だけどね ",
+          "start": 35.86,
+          "end": 36.56
+        },
+        {
+          "text": "糊代",
+          "start": 36.68,
+          "end": 37.82
+        }
+      ]
+    },
+    {
+      "id": "detabare-014",
+      "text": "ああ 僕は",
+      "start": 38.38,
+      "end": 39.1,
+      "translations": {
+        "en": "Ah, I…"
+      },
+      "furigana": [
+        [
+          "ああ ",
+          null
+        ],
+        [
+          "僕は",
+          "ぼくは"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ああ ",
+          "start": 38.38,
+          "end": 38.58
+        },
+        {
+          "text": "僕は",
+          "start": 38.78,
+          "end": 39.06
+        }
+      ]
+    },
+    {
+      "id": "detabare-015",
+      "text": "世界の誰からも愛される存在には",
+      "start": 39.1,
+      "end": 43.88,
+      "translations": {
+        "en": "As someone loved by everyone in the world,"
+      },
+      "furigana": [
+        [
+          "世界の",
+          "せかいの"
+        ],
+        [
+          "誰からも",
+          "だれからも"
+        ],
+        [
+          "愛される",
+          "あいされる"
+        ],
+        [
+          "存在には",
+          "そんざいには"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "世界の",
+          "start": 39.1,
+          "end": 39.68
+        },
+        {
+          "text": "誰からも",
+          "start": 39.9,
+          "end": 41.14
+        },
+        {
+          "text": "愛される",
+          "start": 41.48,
+          "end": 42.56
+        },
+        {
+          "text": "存在には",
+          "start": 42.82,
+          "end": 43.7
+        }
+      ]
+    },
+    {
+      "id": "detabare-016",
+      "text": "なれなかったけど",
+      "start": 44.06,
+      "end": 45.4,
+      "translations": {
+        "en": "I never managed to be that,"
+      },
+      "furigana": [
+        [
+          "なれなかった",
+          null
+        ],
+        [
+          "けど",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "なれなかった",
+          "start": 44.06,
+          "end": 44.86
+        },
+        {
+          "text": "けど",
+          "start": 45,
+          "end": 45.22
+        }
+      ]
+    },
+    {
+      "id": "detabare-017",
+      "text": "何もにもなれなかったけれど",
+      "start": 46.14,
+      "end": 49.36,
+      "translations": {
+        "en": "And though I never became anyone at all,"
+      },
+      "furigana": [
+        [
+          "何もにも",
+          "なにもにも"
+        ],
+        [
+          "なれなかった",
+          null
+        ],
+        [
+          "けれど",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "何もにも",
+          "start": 46.14,
+          "end": 46.78
+        },
+        {
+          "text": "なれなかった",
+          "start": 46.94,
+          "end": 48.56
+        },
+        {
+          "text": "けれど",
+          "start": 48.78,
+          "end": 49.24
+        }
+      ]
+    },
+    {
+      "id": "detabare-018",
+      "text": "君の隣で笑っていたかったなあ",
+      "start": 49.36,
+      "end": 52.98,
+      "translations": {
+        "en": "I wanted to be there beside you, smiling."
+      },
+      "furigana": [
+        [
+          "君の",
+          "きみの"
+        ],
+        [
+          "隣で",
+          "となりで"
+        ],
+        [
+          "笑って",
+          "わらって"
+        ],
+        [
+          "いたかった",
+          null
+        ],
+        [
+          "なあ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "君の",
+          "start": 49.36,
+          "end": 49.92
+        },
+        {
+          "text": "隣で",
+          "start": 50.3,
+          "end": 50.72
+        },
+        {
+          "text": "笑って",
+          "start": 50.88,
+          "end": 51.54
+        },
+        {
+          "text": "いたかった",
+          "start": 51.6,
+          "end": 52.24
+        },
+        {
+          "text": "なあ",
+          "start": 52.48,
+          "end": 52.8
+        }
+      ]
+    },
+    {
+      "id": "detabare-019",
+      "text": "デタラメな気持ちを 歌にのせるよ",
+      "start": 53.28,
+      "end": 56.56,
+      "translations": {
+        "en": "I’ll put these jumbled feelings into a song."
+      },
+      "furigana": [
+        [
+          "デタラメな",
+          null
+        ],
+        [
+          "気持ちを ",
+          "きもちを"
+        ],
+        [
+          "歌に",
+          "うたに"
+        ],
+        [
+          "のせるよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "デタラメな",
+          "start": 53.28,
+          "end": 54.08
+        },
+        {
+          "text": "気持ちを ",
+          "start": 54.22,
+          "end": 54.9
+        },
+        {
+          "text": "歌に",
+          "start": 55.18,
+          "end": 55.48
+        },
+        {
+          "text": "のせるよ",
+          "start": 55.6,
+          "end": 56.38
+        }
+      ]
+    },
+    {
+      "id": "detabare-020",
+      "text": "ネタバレはやめてよね",
+      "start": 57,
+      "end": 59.38,
+      "translations": {
+        "en": "Please don’t spoil the ending."
+      },
+      "furigana": [
+        [
+          "ネタバレは",
+          null
+        ],
+        [
+          "やめてよね",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ネタバレは",
+          "start": 57,
+          "end": 58.08
+        },
+        {
+          "text": "やめてよね",
+          "start": 58.16,
+          "end": 59.2
+        }
+      ]
+    },
+    {
+      "id": "detabare-021",
+      "text": "いや でもちょっとだけなら",
+      "start": 60.74,
+      "end": 62.46,
+      "translations": {
+        "en": "Well, maybe just a little would be okay."
+      },
+      "furigana": [
+        [
+          "いや ",
+          null
+        ],
+        [
+          "でも",
+          null
+        ],
+        [
+          "ちょっと",
+          null
+        ],
+        [
+          "だけなら",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "いや ",
+          "start": 60.74,
+          "end": 60.84
+        },
+        {
+          "text": "でも",
+          "start": 60.9,
+          "end": 61.08
+        },
+        {
+          "text": "ちょっと",
+          "start": 61.14,
+          "end": 61.46
+        },
+        {
+          "text": "だけなら",
+          "start": 61.6,
+          "end": 62.28
+        }
+      ]
+    },
+    {
+      "id": "detabare-022",
+      "text": "まあまあ 宴も酣",
+      "start": 62.52,
+      "end": 64.32,
+      "translations": {
+        "en": "Well then, with the party in full swing…"
+      },
+      "furigana": [
+        [
+          "まあまあ ",
+          null
+        ],
+        [
+          "宴も",
+          "うたげも"
+        ],
+        [
+          "酣",
+          "たけなわ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "まあまあ ",
+          "start": 62.52,
+          "end": 62.92
+        },
+        {
+          "text": "宴も",
+          "start": 63.02,
+          "end": 63.3
+        },
+        {
+          "text": "酣",
+          "start": 63.44,
+          "end": 64.14
+        }
+      ]
+    },
+    {
+      "id": "detabare-023",
+      "text": "さようなら！",
+      "start": 64.6,
+      "end": 66.74,
+      "translations": {
+        "en": "Goodbye!"
+      },
+      "furigana": [
+        [
+          "さようなら！",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "さようなら！",
+          "start": 64.6,
+          "end": 66.56
+        }
+      ]
+    },
+    {
+      "id": "detabare-024",
+      "text": "右見て 左見て",
+      "start": 75.68,
+      "end": 77.24,
+      "translations": {
+        "en": "Look right, look left."
+      },
+      "furigana": [
+        [
+          "右見て ",
+          "みぎみて"
+        ],
+        [
+          "左見て",
+          "ひだりみて"
+        ]
+      ]
+    },
+    {
+      "id": "detabare-025",
+      "text": "3回回って もうやめた",
+      "start": 77.5,
+      "end": 79.2,
+      "translations": {
+        "en": "Turn around three times—I’m done now."
+      },
+      "furigana": [
+        [
+          "3回",
+          "さんかい"
+        ],
+        [
+          "回って ",
+          "まわって"
+        ],
+        [
+          "もう",
+          null
+        ],
+        [
+          "やめた",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "detabare-026",
+      "text": "右見て 左見て",
+      "start": 79.36,
+      "end": 80.9,
+      "translations": {
+        "en": "Look right, look left."
+      },
+      "furigana": [
+        [
+          "右見て ",
+          "みぎみて"
+        ],
+        [
+          "左見て",
+          "ひだりみて"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "右見て ",
+          "start": 79.36,
+          "end": 79.82
+        },
+        {
+          "text": "左見て",
+          "start": 80.18,
+          "end": 80.72
+        }
+      ]
+    },
+    {
+      "id": "detabare-027",
+      "text": "3回回って もうやめた",
+      "start": 81.2,
+      "end": 82.9,
+      "translations": {
+        "en": "Turn around three times—I’m done now."
+      },
+      "furigana": [
+        [
+          "3回",
+          "さんかい"
+        ],
+        [
+          "回って ",
+          "まわって"
+        ],
+        [
+          "もう",
+          null
+        ],
+        [
+          "やめた",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "3回",
+          "start": 81.2,
+          "end": 81.62
+        },
+        {
+          "text": "回って ",
+          "start": 81.66,
+          "end": 82.1
+        },
+        {
+          "text": "もう",
+          "start": 82.16,
+          "end": 82.32
+        },
+        {
+          "text": "やめた",
+          "start": 82.36,
+          "end": 82.72
+        }
+      ]
+    },
+    {
+      "id": "detabare-028",
+      "text": "優しい君がそばにいてくれてよかった",
+      "start": 83.06,
+      "end": 85.42,
+      "translations": {
+        "en": "I’m glad you were there beside me, being kind."
+      },
+      "furigana": [
+        [
+          "優しい",
+          "やさしい"
+        ],
+        [
+          "君が",
+          "きみが"
+        ],
+        [
+          "そばに",
+          null
+        ],
+        [
+          "いてくれて",
+          null
+        ],
+        [
+          "よかった",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "優しい",
+          "start": 83.06,
+          "end": 83.48
+        },
+        {
+          "text": "君が",
+          "start": 83.54,
+          "end": 83.84
+        },
+        {
+          "text": "そばに",
+          "start": 83.88,
+          "end": 84.2
+        },
+        {
+          "text": "いてくれて",
+          "start": 84.26,
+          "end": 84.76
+        },
+        {
+          "text": "よかった",
+          "start": 84.8,
+          "end": 85.24
+        }
+      ]
+    },
+    {
+      "id": "detabare-029",
+      "text": "厳しい君がそばにいてくれてよかった",
+      "start": 86.74,
+      "end": 89.12,
+      "translations": {
+        "en": "I’m glad you were there beside me, being stern."
+      },
+      "furigana": [
+        [
+          "厳しい",
+          "きびしい"
+        ],
+        [
+          "君が",
+          "きみが"
+        ],
+        [
+          "そばに",
+          null
+        ],
+        [
+          "いてくれて",
+          null
+        ],
+        [
+          "よかった",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "厳しい",
+          "start": 86.74,
+          "end": 87.14
+        },
+        {
+          "text": "君が",
+          "start": 87.2,
+          "end": 87.5
+        },
+        {
+          "text": "そばに",
+          "start": 87.56,
+          "end": 87.88
+        },
+        {
+          "text": "いてくれて",
+          "start": 87.94,
+          "end": 88.44
+        },
+        {
+          "text": "よかった",
+          "start": 88.48,
+          "end": 88.94
+        }
+      ]
+    },
+    {
+      "id": "detabare-030",
+      "text": "どうでもいい君もそばにいてくれてよかった",
+      "start": 90.22,
+      "end": 92.82,
+      "translations": {
+        "en": "Even you, who didn’t matter—I’m glad you were beside me."
+      },
+      "furigana": [
+        [
+          "どうでもいい",
+          null
+        ],
+        [
+          "君も",
+          "きみも"
+        ],
+        [
+          "そばに",
+          null
+        ],
+        [
+          "いてくれて",
+          null
+        ],
+        [
+          "よかった",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "どうでもいい",
+          "start": 90.22,
+          "end": 90.86
+        },
+        {
+          "text": "君も",
+          "start": 90.9,
+          "end": 91.2
+        },
+        {
+          "text": "そばに",
+          "start": 91.26,
+          "end": 91.58
+        },
+        {
+          "text": "いてくれて",
+          "start": 91.64,
+          "end": 92.14
+        },
+        {
+          "text": "よかった",
+          "start": 92.18,
+          "end": 92.64
+        }
+      ]
+    },
+    {
+      "id": "detabare-031",
+      "text": "やっぱり 嘘 どうでもいい",
+      "start": 93.9,
+      "end": 96.4,
+      "translations": {
+        "en": "Actually, that’s a lie. Saying you didn’t matter—"
+      },
+      "furigana": [
+        [
+          "やっぱり ",
+          null
+        ],
+        [
+          "嘘 ",
+          "うそ"
+        ],
+        [
+          "どうでもいい",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "やっぱり ",
+          "start": 93.9,
+          "end": 94.36
+        },
+        {
+          "text": "嘘 ",
+          "start": 94.88,
+          "end": 95.08
+        },
+        {
+          "text": "どうでもいい",
+          "start": 95.52,
+          "end": 96.22
+        }
+      ]
+    },
+    {
+      "id": "detabare-032",
+      "text": "なんて嘘",
+      "start": 96.9,
+      "end": 98.1,
+      "translations": {
+        "en": "That was a lie."
+      },
+      "furigana": [
+        [
+          "なんて",
+          null
+        ],
+        [
+          "嘘",
+          "うそ"
+        ]
+      ]
+    },
+    {
+      "id": "detabare-033",
+      "text": "ああ 僕は世界のどこかで このままでさ",
+      "start": 114.06,
+      "end": 118.42,
+      "translations": {
+        "en": "Ah, somewhere in this world, just as I am,"
+      },
+      "furigana": [
+        [
+          "ああ ",
+          null
+        ],
+        [
+          "僕は",
+          "ぼくは"
+        ],
+        [
+          "世界の",
+          "せかいの"
+        ],
+        [
+          "どこかで ",
+          null
+        ],
+        [
+          "このままでさ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ああ ",
+          "start": 114.06,
+          "end": 114.28
+        },
+        {
+          "text": "僕は",
+          "start": 114.46,
+          "end": 114.74
+        },
+        {
+          "text": "世界の",
+          "start": 114.78,
+          "end": 115.36
+        },
+        {
+          "text": "どこかで ",
+          "start": 115.6,
+          "end": 116.44
+        },
+        {
+          "text": "このままでさ",
+          "start": 116.76,
+          "end": 118.24
+        }
+      ]
+    },
+    {
+      "id": "detabare-034",
+      "text": "存在していいんだってことを",
+      "start": 118.6,
+      "end": 121.08,
+      "translations": {
+        "en": "It’s okay for me to exist—"
+      },
+      "furigana": [
+        [
+          "存在して",
+          "そんざいして"
+        ],
+        [
+          "いいんだって",
+          null
+        ],
+        [
+          "ことを",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "存在して",
+          "start": 118.6,
+          "end": 119.4
+        },
+        {
+          "text": "いいんだって",
+          "start": 119.82,
+          "end": 120.32
+        },
+        {
+          "text": "ことを",
+          "start": 120.46,
+          "end": 120.9
+        }
+      ]
+    },
+    {
+      "id": "detabare-035",
+      "text": "感じさせてくれたのは",
+      "start": 121.84,
+      "end": 123.96,
+      "translations": {
+        "en": "What made me feel that way"
+      },
+      "furigana": [
+        [
+          "感じさせて",
+          "かんじさせて"
+        ],
+        [
+          "くれたのは",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "感じさせて",
+          "start": 121.84,
+          "end": 122.52
+        },
+        {
+          "text": "くれたのは",
+          "start": 122.64,
+          "end": 123.78
+        }
+      ]
+    },
+    {
+      "id": "detabare-036",
+      "text": "君のそんな言葉だった気がするから",
+      "start": 124.1,
+      "end": 128.48,
+      "translations": {
+        "en": "Was something you said, I think."
+      },
+      "furigana": [
+        [
+          "君の",
+          "きみの"
+        ],
+        [
+          "そんな",
+          null
+        ],
+        [
+          "言葉だった",
+          "ことばだった"
+        ],
+        [
+          "気がするから",
+          "きがするから"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "君の",
+          "start": 124.1,
+          "end": 124.92
+        },
+        {
+          "text": "そんな",
+          "start": 125.04,
+          "end": 125.64
+        },
+        {
+          "text": "言葉だった",
+          "start": 125.98,
+          "end": 126.78
+        },
+        {
+          "text": "気がするから",
+          "start": 127.12,
+          "end": 128.3
+        }
+      ]
+    },
+    {
+      "id": "detabare-037",
+      "text": "ああ 僕は",
+      "start": 128.84,
+      "end": 129.54,
+      "translations": {
+        "en": "Ah, I…"
+      },
+      "furigana": [
+        [
+          "ああ ",
+          null
+        ],
+        [
+          "僕は",
+          "ぼくは"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ああ ",
+          "start": 128.84,
+          "end": 129.06
+        },
+        {
+          "text": "僕は",
+          "start": 129.22,
+          "end": 129.5
+        }
+      ]
+    },
+    {
+      "id": "detabare-038",
+      "text": "世界の誰からも愛される存在には",
+      "start": 129.54,
+      "end": 134.36,
+      "translations": {
+        "en": "As someone loved by everyone in the world,"
+      },
+      "furigana": [
+        [
+          "世界の",
+          "せかいの"
+        ],
+        [
+          "誰からも",
+          "だれからも"
+        ],
+        [
+          "愛される",
+          "あいされる"
+        ],
+        [
+          "存在には",
+          "そんざいには"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "世界の",
+          "start": 129.54,
+          "end": 130.12
+        },
+        {
+          "text": "誰からも",
+          "start": 130.36,
+          "end": 131.62
+        },
+        {
+          "text": "愛される",
+          "start": 131.94,
+          "end": 133
+        },
+        {
+          "text": "存在には",
+          "start": 133.34,
+          "end": 134.18
+        }
+      ]
+    },
+    {
+      "id": "detabare-039",
+      "text": "なれなかったけど",
+      "start": 134.54,
+      "end": 135.84,
+      "translations": {
+        "en": "I never managed to be that,"
+      },
+      "furigana": [
+        [
+          "なれなかった",
+          null
+        ],
+        [
+          "けど",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "なれなかった",
+          "start": 134.54,
+          "end": 135.3
+        },
+        {
+          "text": "けど",
+          "start": 135.44,
+          "end": 135.66
+        }
+      ]
+    },
+    {
+      "id": "detabare-040",
+      "text": "何もにもなれなかったけれど",
+      "start": 136.62,
+      "end": 139.82,
+      "translations": {
+        "en": "And though I never became anyone at all,"
+      },
+      "furigana": [
+        [
+          "何もにも",
+          "なにもにも"
+        ],
+        [
+          "なれなかった",
+          null
+        ],
+        [
+          "けれど",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "何もにも",
+          "start": 136.62,
+          "end": 137.26
+        },
+        {
+          "text": "なれなかった",
+          "start": 137.42,
+          "end": 139
+        },
+        {
+          "text": "けれど",
+          "start": 139.26,
+          "end": 139.72
+        }
+      ]
+    },
+    {
+      "id": "detabare-041",
+      "text": "君の隣で笑っていたかったなあ",
+      "start": 139.82,
+      "end": 143.44,
+      "translations": {
+        "en": "I wanted to be there beside you, smiling."
+      },
+      "furigana": [
+        [
+          "君の",
+          "きみの"
+        ],
+        [
+          "隣で",
+          "となりで"
+        ],
+        [
+          "笑って",
+          "わらって"
+        ],
+        [
+          "いたかった",
+          null
+        ],
+        [
+          "なあ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "君の",
+          "start": 139.82,
+          "end": 140.4
+        },
+        {
+          "text": "隣で",
+          "start": 140.76,
+          "end": 141.2
+        },
+        {
+          "text": "笑って",
+          "start": 141.34,
+          "end": 142
+        },
+        {
+          "text": "いたかった",
+          "start": 142.08,
+          "end": 142.7
+        },
+        {
+          "text": "なあ",
+          "start": 142.94,
+          "end": 143.26
+        }
+      ]
+    },
+    {
+      "id": "detabare-042",
+      "text": "デタラメな気持ちを 歌にのせるよ",
+      "start": 143.74,
+      "end": 147.04,
+      "translations": {
+        "en": "I’ll put these jumbled feelings into a song."
+      },
+      "furigana": [
+        [
+          "デタラメな",
+          null
+        ],
+        [
+          "気持ちを ",
+          "きもちを"
+        ],
+        [
+          "歌に",
+          "うたに"
+        ],
+        [
+          "のせるよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "デタラメな",
+          "start": 143.74,
+          "end": 144.56
+        },
+        {
+          "text": "気持ちを ",
+          "start": 144.66,
+          "end": 145.36
+        },
+        {
+          "text": "歌に",
+          "start": 145.64,
+          "end": 145.94
+        },
+        {
+          "text": "のせるよ",
+          "start": 146.06,
+          "end": 146.86
+        }
+      ]
+    },
+    {
+      "id": "detabare-043",
+      "text": "ネタバレはやめてよね",
+      "start": 147.46,
+      "end": 149.82,
+      "translations": {
+        "en": "Please don’t spoil the ending."
+      },
+      "furigana": [
+        [
+          "ネタバレは",
+          null
+        ],
+        [
+          "やめてよね",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ネタバレは",
+          "start": 147.46,
+          "end": 148.54
+        },
+        {
+          "text": "やめてよね",
+          "start": 148.62,
+          "end": 149.64
+        }
+      ]
+    },
+    {
+      "id": "detabare-044",
+      "text": "いや でもちょっとだけなら",
+      "start": 151.18,
+      "end": 152.92,
+      "translations": {
+        "en": "Well, maybe just a little would be okay."
+      },
+      "furigana": [
+        [
+          "いや ",
+          null
+        ],
+        [
+          "でも",
+          null
+        ],
+        [
+          "ちょっと",
+          null
+        ],
+        [
+          "だけなら",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "いや ",
+          "start": 151.18,
+          "end": 151.3
+        },
+        {
+          "text": "でも",
+          "start": 151.38,
+          "end": 151.56
+        },
+        {
+          "text": "ちょっと",
+          "start": 151.62,
+          "end": 151.94
+        },
+        {
+          "text": "だけなら",
+          "start": 152.06,
+          "end": 152.74
+        }
+      ]
+    },
+    {
+      "id": "detabare-045",
+      "text": "まあまあ 宴も酣",
+      "start": 153,
+      "end": 154.78,
+      "translations": {
+        "en": "Well then, with the party in full swing…"
+      },
+      "furigana": [
+        [
+          "まあまあ ",
+          null
+        ],
+        [
+          "宴も",
+          "うたげも"
+        ],
+        [
+          "酣",
+          "たけなわ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "まあまあ ",
+          "start": 153,
+          "end": 153.4
+        },
+        {
+          "text": "宴も",
+          "start": 153.4,
+          "end": 153.76
+        },
+        {
+          "text": "酣",
+          "start": 153.9,
+          "end": 154.6
+        }
+      ]
+    },
+    {
+      "id": "detabare-046",
+      "text": "さようなら！",
+      "start": 155.06,
+      "end": 157.2,
+      "translations": {
+        "en": "Goodbye!"
+      },
+      "furigana": [
+        [
+          "さようなら！",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "さようなら！",
+          "start": 155.06,
+          "end": 157.02
+        }
+      ]
+    }
+  ]
+}
