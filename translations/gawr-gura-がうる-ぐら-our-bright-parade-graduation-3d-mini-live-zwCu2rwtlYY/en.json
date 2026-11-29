@@ -1,0 +1,483 @@
+{
+  "schemaVersion": 5,
+  "videoId": "zwCu2rwtlYY",
+  "videoUrl": "https://www.youtube.com/watch?v=zwCu2rwtlYY",
+  "videoTitle": "【Gawr Gura/がうる・ぐら】　Our Bright Parade　【Graduation 3D Mini Live 】",
+  "title": "Gawr Gura sings Ikanaide (Acoustic Version)",
+  "artist": "",
+  "originalLanguage": "ja",
+  "translationLanguage": "en",
+  "offset": 0,
+  "furiganaEnabled": true,
+  "display": {
+    "sweepColor": "#f472b6"
+  },
+  "source": null,
+  "blocks": [
+    {
+      "id": "zwCu2rwtlYY-line-01",
+      "text": "Parade, parade, parade! 輝くんだよ",
+      "start": 11.3,
+      "end": 15.66,
+      "translations": {
+        "en": "Parade, parade, parade! We will shine!"
+      },
+      "furigana": [
+        [
+          "Parade, ",
+          null
+        ],
+        [
+          "parade, ",
+          null
+        ],
+        [
+          "parade! ",
+          null
+        ],
+        [
+          "輝",
+          "かがや"
+        ],
+        [
+          "くんだよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "Parade, ",
+          "start": 11.3,
+          "end": 11.84
+        },
+        {
+          "text": "parade, ",
+          "start": 11.94,
+          "end": 12.52
+        },
+        {
+          "text": "parade! ",
+          "start": 12.58,
+          "end": 13.58
+        },
+        {
+          "text": "輝",
+          "start": 13.58,
+          "end": 14.28
+        },
+        {
+          "text": "くんだよ",
+          "start": 14.36,
+          "end": 15.16
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-02",
+      "text": "悔しさも 愛しさも 連れておいで",
+      "start": 16.32,
+      "end": 21.5,
+      "translations": {
+        "en": "Bring your frustration and your love along."
+      },
+      "furigana": [
+        [
+          "悔",
+          "くや"
+        ],
+        [
+          "しさも ",
+          null
+        ],
+        [
+          "愛",
+          "いと"
+        ],
+        [
+          "しさも ",
+          null
+        ],
+        [
+          "連",
+          "つ"
+        ],
+        [
+          "れておいで",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "悔",
+          "start": 16.32,
+          "end": 16.52
+        },
+        {
+          "text": "しさも ",
+          "start": 16.7,
+          "end": 17.14
+        },
+        {
+          "text": "愛",
+          "start": 17.5,
+          "end": 17.7
+        },
+        {
+          "text": "しさも ",
+          "start": 18.02,
+          "end": 18.66
+        },
+        {
+          "text": "連",
+          "start": 19,
+          "end": 19.14
+        },
+        {
+          "text": "れておいで",
+          "start": 19.48,
+          "end": 21
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-03",
+      "text": "風 夢 羽 飛び立てるさ",
+      "start": 21.59,
+      "end": 25.85,
+      "translations": {
+        "en": "Wind, dreams, wings—we can take flight."
+      },
+      "furigana": [
+        [
+          "風 ",
+          "かぜ"
+        ],
+        [
+          "夢 ",
+          "ゆめ"
+        ],
+        [
+          "羽 ",
+          "はね"
+        ],
+        [
+          "飛",
+          "と"
+        ],
+        [
+          "び",
+          null
+        ],
+        [
+          "立",
+          "た"
+        ],
+        [
+          "てるさ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "風 ",
+          "start": 21.59,
+          "end": 21.87
+        },
+        {
+          "text": "夢 ",
+          "start": 22.21,
+          "end": 22.49
+        },
+        {
+          "text": "羽 ",
+          "start": 22.79,
+          "end": 23.11
+        },
+        {
+          "text": "飛",
+          "start": 23.75,
+          "end": 23.85
+        },
+        {
+          "text": "び",
+          "start": 24.07,
+          "end": 24.31
+        },
+        {
+          "text": "立",
+          "start": 24.41,
+          "end": 24.49
+        },
+        {
+          "text": "てるさ",
+          "start": 24.57,
+          "end": 25.35
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-04",
+      "text": "ささやかな祈りは光 終わりなき兆し",
+      "start": 26.44,
+      "end": 32.38,
+      "translations": {
+        "en": "Our little prayers are light, an endless sign of things to come."
+      },
+      "furigana": [
+        [
+          "ささやかな",
+          null
+        ],
+        [
+          "祈",
+          "いの"
+        ],
+        [
+          "りは",
+          null
+        ],
+        [
+          "光 ",
+          "ひかり"
+        ],
+        [
+          "終",
+          "お"
+        ],
+        [
+          "わりなき",
+          null
+        ],
+        [
+          "兆",
+          "きざ"
+        ],
+        [
+          "し",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ささやかな",
+          "start": 26.44,
+          "end": 27.72
+        },
+        {
+          "text": "祈",
+          "start": 27.82,
+          "end": 28.02
+        },
+        {
+          "text": "りは",
+          "start": 28.14,
+          "end": 28.34
+        },
+        {
+          "text": "光 ",
+          "start": 28.4,
+          "end": 29
+        },
+        {
+          "text": "終",
+          "start": 29.6,
+          "end": 29.62
+        },
+        {
+          "text": "わりなき",
+          "start": 29.84,
+          "end": 30.94
+        },
+        {
+          "text": "兆",
+          "start": 31.12,
+          "end": 31.54
+        },
+        {
+          "text": "し",
+          "start": 31.74,
+          "end": 31.88
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-05",
+      "text": "君と飛び込んでゆく 素敵なスタートさ",
+      "start": 32.38,
+      "end": 36.82,
+      "translations": {
+        "en": "Diving in with you—what a wonderful beginning!"
+      },
+      "furigana": [
+        [
+          "君",
+          "きみ"
+        ],
+        [
+          "と",
+          null
+        ],
+        [
+          "飛",
+          "と"
+        ],
+        [
+          "び",
+          null
+        ],
+        [
+          "込",
+          "こ"
+        ],
+        [
+          "んでゆく ",
+          null
+        ],
+        [
+          "素敵",
+          "すてき"
+        ],
+        [
+          "な",
+          null
+        ],
+        [
+          "スタートさ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "君",
+          "start": 32.38,
+          "end": 32.64
+        },
+        {
+          "text": "と",
+          "start": 32.72,
+          "end": 32.82
+        },
+        {
+          "text": "飛",
+          "start": 33.36,
+          "end": 33.46
+        },
+        {
+          "text": "び",
+          "start": 33.52,
+          "end": 33.6
+        },
+        {
+          "text": "込",
+          "start": 33.66,
+          "end": 33.76
+        },
+        {
+          "text": "んでゆく ",
+          "start": 33.98,
+          "end": 34.42
+        },
+        {
+          "text": "素敵",
+          "start": 34.88,
+          "end": 35.2
+        },
+        {
+          "text": "な",
+          "start": 35.24,
+          "end": 35.34
+        },
+        {
+          "text": "スタートさ",
+          "start": 35.4,
+          "end": 36.32
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-06",
+      "text": "ここから これから",
+      "start": 36.86,
+      "end": 39.54,
+      "translations": {
+        "en": "From here, from now on."
+      },
+      "furigana": [
+        [
+          "ここから ",
+          null
+        ],
+        [
+          "これから",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ここから ",
+          "start": 36.86,
+          "end": 37.78
+        },
+        {
+          "text": "これから",
+          "start": 38.12,
+          "end": 39.04
+        }
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-07",
+      "text": "Our bright parade, parade!",
+      "start": null,
+      "end": null,
+      "translations": {
+        "en": "Our bright parade, parade!"
+      },
+      "furigana": [
+        [
+          "Our ",
+          null
+        ],
+        [
+          "bright ",
+          null
+        ],
+        [
+          "parade, ",
+          null
+        ],
+        [
+          "parade!",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "zwCu2rwtlYY-line-08",
+      "text": "Our bright parade, parade!",
+      "start": null,
+      "end": null,
+      "translations": {
+        "en": "Our bright parade, parade!"
+      },
+      "furigana": [
+        [
+          "Our ",
+          null
+        ],
+        [
+          "bright ",
+          null
+        ],
+        [
+          "parade, ",
+          null
+        ],
+        [
+          "parade!",
+          null
+        ]
+      ]
+    }
+  ]
+}
