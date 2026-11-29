@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 5,
+  "videoId": "lGNdW4I_nRA",
+  "videoUrl": "https://www.youtube.com/watch?v=lGNdW4I_nRA",
+  "videoTitle": "Gawr Gura sings Ikanaide (Acoustic Version)",
+  "title": "gura ikanaide",
+  "artist": "",
+  "originalLanguage": "und",
+  "translationLanguage": "en",
+  "offset": 0,
+  "furiganaEnabled": true,
+  "display": {
+    "sweepColor": "#f472b6"
+  },
+  "source": null,
+  "blocks": [
+    {
+      "id": "ikanaide-01",
+      "text": "何でもないと口をつぐんだ",
+      "start": 30.44,
+      "end": 34.06,
+      "translations": {
+        "en": "I said it was nothing and kept my lips sealed."
+      },
+      "furigana": [
+        [
+          "何",
+          "なん"
+        ],
+        [
+          "でもないと",
+          null
+        ],
+        [
+          "口",
+          "くち"
+        ],
+        [
+          "をつぐんだ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "何でも",
+          "start": 30.44,
+          "end": 31.24
+        },
+        {
+          "text": "ないと",
+          "start": 31.34,
+          "end": 31.82
+        },
+        {
+          "text": "口を",
+          "start": 31.94,
+          "end": 32.66
+        },
+        {
+          "text": "つぐんだ",
+          "start": 32.76,
+          "end": 33.56
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-02",
+      "text": "ホントはちょっと足を止めたくて",
+      "start": 37.24,
+      "end": 40.76,
+      "translations": {
+        "en": "The truth is, I wanted to stop for a moment."
+      },
+      "furigana": [
+        [
+          "ホントはちょっと",
+          null
+        ],
+        [
+          "足",
+          "あし"
+        ],
+        [
+          "を",
+          null
+        ],
+        [
+          "止",
+          "と"
+        ],
+        [
+          "めたくて",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ホントは",
+          "start": 37.24,
+          "end": 37.92
+        },
+        {
+          "text": "ちょっと",
+          "start": 38.02,
+          "end": 38.52
+        },
+        {
+          "text": "足を",
+          "start": 38.7,
+          "end": 39.14
+        },
+        {
+          "text": "止めたくて",
+          "start": 39.26,
+          "end": 40.26
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-03",
+      "text": "だけどもきみは早足ですっと前を行くから",
+      "start": 43.88,
+      "end": 49.64,
+      "translations": {
+        "en": "But you walked briskly on ahead,"
+      },
+      "furigana": [
+        [
+          "だけどもきみは",
+          null
+        ],
+        [
+          "早足",
+          "はやあし"
+        ],
+        [
+          "ですっと",
+          null
+        ],
+        [
+          "前",
+          "まえ"
+        ],
+        [
+          "を",
+          null
+        ],
+        [
+          "行",
+          "い"
+        ],
+        [
+          "くから",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "だけども",
+          "start": 43.88,
+          "end": 44.6
+        },
+        {
+          "text": "きみは",
+          "start": 44.72,
+          "end": 45.26
+        },
+        {
+          "text": "早足で",
+          "start": 45.38,
+          "end": 46.3
+        },
+        {
+          "text": "すっと",
+          "start": 46.44,
+          "end": 46.92
+        },
+        {
+          "text": "前を",
+          "start": 47.08,
+          "end": 47.8
+        },
+        {
+          "text": "行くから",
+          "start": 48.02,
+          "end": 49.14
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-04",
+      "text": "ぼくはそれを見つめてる",
+      "start": 50.26,
+      "end": 54.74,
+      "translations": {
+        "en": "and I just watched you go."
+      },
+      "furigana": [
+        [
+          "ぼくはそれを",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "つめてる",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ぼくは",
+          "start": 50.26,
+          "end": 50.84
+        },
+        {
+          "text": "それを",
+          "start": 51.16,
+          "end": 52.06
+        },
+        {
+          "text": "見つめてる",
+          "start": 52.34,
+          "end": 54.24
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-05",
+      "text": "最終便 きみは乗る ぼくを置いてって",
+      "start": 57.48,
+      "end": 63.36,
+      "translations": {
+        "en": "You take the last train, leaving me behind."
+      },
+      "furigana": [
+        [
+          "最終便",
+          "さいしゅうびん"
+        ],
+        [
+          " きみは",
+          null
+        ],
+        [
+          "乗",
+          "の"
+        ],
+        [
+          "る ぼくを",
+          null
+        ],
+        [
+          "置",
+          "お"
+        ],
+        [
+          "いてって",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "最終便 ",
+          "start": 57.48,
+          "end": 58.5
+        },
+        {
+          "text": "きみは",
+          "start": 58.96,
+          "end": 59.7
+        },
+        {
+          "text": "乗る ",
+          "start": 59.8,
+          "end": 60.14
+        },
+        {
+          "text": "ぼくを",
+          "start": 60.38,
+          "end": 61.08
+        },
+        {
+          "text": "置いてって",
+          "start": 61.34,
+          "end": 62.86
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-06",
+      "text": "はしりだす ゆっくりと 地面がずれていく",
+      "start": 64.14,
+      "end": 69.82,
+      "translations": {
+        "en": "It starts moving slowly, the ground slipping away."
+      },
+      "furigana": [
+        [
+          "はしりだす ゆっくりと ",
+          null
+        ],
+        [
+          "地面",
+          "じめん"
+        ],
+        [
+          "がずれていく",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "はしりだす ",
+          "start": 64.14,
+          "end": 65.1
+        },
+        {
+          "text": "ゆっくりと ",
+          "start": 65.6,
+          "end": 66.56
+        },
+        {
+          "text": "地面が",
+          "start": 67.06,
+          "end": 67.98
+        },
+        {
+          "text": "ずれていく",
+          "start": 68.1,
+          "end": 69.32
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-07",
+      "text": "泣いちゃだめ 泣いちゃだめ",
+      "start": 70.86,
+      "end": 73.76,
+      "translations": {
+        "en": "Don't cry. Don't cry."
+      },
+      "furigana": [
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ ",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "泣いちゃ",
+          "start": 70.86,
+          "end": 71.36
+        },
+        {
+          "text": "だめ ",
+          "start": 71.46,
+          "end": 71.78
+        },
+        {
+          "text": "泣いちゃ",
+          "start": 72.5,
+          "end": 73.02
+        },
+        {
+          "text": "だめ",
+          "start": 73.12,
+          "end": 73.46
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-08",
+      "text": "でもホントは言いたいよ",
+      "start": 73.76,
+      "end": 76.62,
+      "translations": {
+        "en": "But what I really want to say is,"
+      },
+      "furigana": [
+        [
+          "でもホントは",
+          null
+        ],
+        [
+          "言",
+          "い"
+        ],
+        [
+          "いたいよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "でも",
+          "start": 73.76,
+          "end": 74.06
+        },
+        {
+          "text": "ホントは",
+          "start": 74.2,
+          "end": 74.96
+        },
+        {
+          "text": "言いたいよ",
+          "start": 75.14,
+          "end": 76.12
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-09",
+      "text": "「いかないで」",
+      "start": 77.48,
+      "end": 80.3,
+      "translations": {
+        "en": "“Don't go.”"
+      },
+      "furigana": [
+        [
+          "「いかないで」",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "ikanaide-10",
+      "text": "遠くへと 消えていく ぼくを置いてって",
+      "start": 81.02,
+      "end": 86.68,
+      "translations": {
+        "en": "You fade into the distance, leaving me behind."
+      },
+      "furigana": [
+        [
+          "遠",
+          "とお"
+        ],
+        [
+          "くへと ",
+          null
+        ],
+        [
+          "消",
+          "き"
+        ],
+        [
+          "えていく ぼくを",
+          null
+        ],
+        [
+          "置",
+          "お"
+        ],
+        [
+          "いてって",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "遠くへと ",
+          "start": 81.02,
+          "end": 81.98
+        },
+        {
+          "text": "消えていく ",
+          "start": 82.48,
+          "end": 83.68
+        },
+        {
+          "text": "ぼくを",
+          "start": 84,
+          "end": 84.64
+        },
+        {
+          "text": "置いてって",
+          "start": 84.92,
+          "end": 86.18
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-11",
+      "text": "もう随分 見えないよ 夜が崩れていく",
+      "start": 87.76,
+      "end": 93.42,
+      "translations": {
+        "en": "You're long out of sight now; the night falls apart."
+      },
+      "furigana": [
+        [
+          "もう",
+          null
+        ],
+        [
+          "随分",
+          "ずいぶん"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "えないよ ",
+          null
+        ],
+        [
+          "夜",
+          "よる"
+        ],
+        [
+          "が",
+          null
+        ],
+        [
+          "崩",
+          "くず"
+        ],
+        [
+          "れていく",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "もう",
+          "start": 87.76,
+          "end": 88.04
+        },
+        {
+          "text": "随分 ",
+          "start": 88.14,
+          "end": 88.96
+        },
+        {
+          "text": "見えないよ ",
+          "start": 89.18,
+          "end": 90.36
+        },
+        {
+          "text": "夜が",
+          "start": 90.64,
+          "end": 91.22
+        },
+        {
+          "text": "崩れていく",
+          "start": 91.48,
+          "end": 92.92
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-12",
+      "text": "泣いちゃだめ 泣いちゃだめ",
+      "start": 94.54,
+      "end": 97.44,
+      "translations": {
+        "en": "Don't cry. Don't cry."
+      },
+      "furigana": [
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ ",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "泣いちゃ",
+          "start": 94.54,
+          "end": 95.04
+        },
+        {
+          "text": "だめ ",
+          "start": 95.16,
+          "end": 95.48
+        },
+        {
+          "text": "泣いちゃ",
+          "start": 96.2,
+          "end": 96.72
+        },
+        {
+          "text": "だめ",
+          "start": 96.82,
+          "end": 97.18
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-13",
+      "text": "でもホントは言いたいよ",
+      "start": 97.44,
+      "end": 100.12,
+      "translations": {
+        "en": "But what I really want to say is,"
+      },
+      "furigana": [
+        [
+          "でもホントは",
+          null
+        ],
+        [
+          "言",
+          "い"
+        ],
+        [
+          "いたいよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "でも",
+          "start": 97.44,
+          "end": 97.74
+        },
+        {
+          "text": "ホントは",
+          "start": 97.9,
+          "end": 98.58
+        },
+        {
+          "text": "言いたいよ",
+          "start": 98.7,
+          "end": 99.62
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-14",
+      "text": "「いかないで」",
+      "start": 100.84,
+      "end": 103.78,
+      "translations": {
+        "en": "“Don't go.”"
+      },
+      "furigana": [
+        [
+          "「いかないで」",
+          null
+        ]
+      ]
+    },
+    {
+      "id": "ikanaide-15",
+      "text": "祭りも終わればいつもと同じ",
+      "start": 134.24,
+      "end": 138,
+      "translations": {
+        "en": "Once the festival ends, everything is back to normal."
+      },
+      "furigana": [
+        [
+          "祭",
+          "まつ"
+        ],
+        [
+          "りも",
+          null
+        ],
+        [
+          "終",
+          "お"
+        ],
+        [
+          "わればいつもと",
+          null
+        ],
+        [
+          "同",
+          "おな"
+        ],
+        [
+          "じ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "祭りも",
+          "start": 134.24,
+          "end": 135.14
+        },
+        {
+          "text": "終われば",
+          "start": 135.24,
+          "end": 135.74
+        },
+        {
+          "text": "いつもと",
+          "start": 135.9,
+          "end": 136.58
+        },
+        {
+          "text": "同じ",
+          "start": 136.8,
+          "end": 137.5
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-16",
+      "text": "変わらぬ夜が来るんだと知った",
+      "start": 141.06,
+      "end": 144.66,
+      "translations": {
+        "en": "I realized the same old night would come."
+      },
+      "furigana": [
+        [
+          "変",
+          "か"
+        ],
+        [
+          "わらぬ",
+          null
+        ],
+        [
+          "夜",
+          "よる"
+        ],
+        [
+          "が",
+          null
+        ],
+        [
+          "来",
+          "く"
+        ],
+        [
+          "るんだと",
+          null
+        ],
+        [
+          "知",
+          "し"
+        ],
+        [
+          "った",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "変わらぬ",
+          "start": 141.06,
+          "end": 141.76
+        },
+        {
+          "text": "夜が",
+          "start": 141.86,
+          "end": 142.38
+        },
+        {
+          "text": "来るんだと",
+          "start": 142.5,
+          "end": 143.38
+        },
+        {
+          "text": "知った",
+          "start": 143.52,
+          "end": 144.16
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-17",
+      "text": "だけどもきみはいつもよりずっと色っぽく見えて",
+      "start": 147.78,
+      "end": 153.48,
+      "translations": {
+        "en": "But you looked so much more captivating than usual,"
+      },
+      "furigana": [
+        [
+          "だけどもきみはいつもよりずっと",
+          null
+        ],
+        [
+          "色",
+          "いろ"
+        ],
+        [
+          "っぽく",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "えて",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "だけども",
+          "start": 147.78,
+          "end": 148.52
+        },
+        {
+          "text": "きみは",
+          "start": 148.64,
+          "end": 149.18
+        },
+        {
+          "text": "いつもより",
+          "start": 149.34,
+          "end": 150.24
+        },
+        {
+          "text": "ずっと",
+          "start": 150.32,
+          "end": 150.86
+        },
+        {
+          "text": "色っぽく",
+          "start": 151.08,
+          "end": 151.92
+        },
+        {
+          "text": "見えて",
+          "start": 152,
+          "end": 152.98
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-18",
+      "text": "ぼくはそれを見つめてる",
+      "start": 154.02,
+      "end": 158.44,
+      "translations": {
+        "en": "and I just watched you go."
+      },
+      "furigana": [
+        [
+          "ぼくはそれを",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "つめてる",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "ぼくは",
+          "start": 154.02,
+          "end": 154.56
+        },
+        {
+          "text": "それを",
+          "start": 154.86,
+          "end": 155.8
+        },
+        {
+          "text": "見つめてる",
+          "start": 156.1,
+          "end": 157.94
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-19",
+      "text": "時間だけが 過ぎていく ぼくを連れてって",
+      "start": 161.22,
+      "end": 166.92,
+      "translations": {
+        "en": "Only time keeps passing, carrying me along."
+      },
+      "furigana": [
+        [
+          "時間",
+          "じかん"
+        ],
+        [
+          "だけが ",
+          null
+        ],
+        [
+          "過",
+          "す"
+        ],
+        [
+          "ぎていく ぼくを",
+          null
+        ],
+        [
+          "連",
+          "つ"
+        ],
+        [
+          "れてって",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "時間だけが ",
+          "start": 161.22,
+          "end": 162.52
+        },
+        {
+          "text": "過ぎていく ",
+          "start": 162.66,
+          "end": 163.84
+        },
+        {
+          "text": "ぼくを",
+          "start": 164.18,
+          "end": 164.74
+        },
+        {
+          "text": "連れてって",
+          "start": 164.96,
+          "end": 166.42
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-20",
+      "text": "帰り道 暗いけれど 一人で大丈夫かな",
+      "start": 167.8,
+      "end": 174.4,
+      "translations": {
+        "en": "The way home is dark; will I be all right alone?"
+      },
+      "furigana": [
+        [
+          "帰",
+          "かえ"
+        ],
+        [
+          "り",
+          null
+        ],
+        [
+          "道",
+          "みち"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "暗",
+          "くら"
+        ],
+        [
+          "いけれど ",
+          null
+        ],
+        [
+          "一人",
+          "ひとり"
+        ],
+        [
+          "で",
+          null
+        ],
+        [
+          "大丈夫",
+          "だいじょうぶ"
+        ],
+        [
+          "かな",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "帰り道 ",
+          "start": 167.8,
+          "end": 168.78
+        },
+        {
+          "text": "暗いけれど ",
+          "start": 169.24,
+          "end": 170.44
+        },
+        {
+          "text": "一人で",
+          "start": 170.72,
+          "end": 171.68
+        },
+        {
+          "text": "大丈夫かな",
+          "start": 171.78,
+          "end": 173.9
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-21",
+      "text": "街灯に 照らされて 影ができている",
+      "start": 174.42,
+      "end": 180.02,
+      "translations": {
+        "en": "The streetlights shine on me, casting a shadow."
+      },
+      "furigana": [
+        [
+          "街灯",
+          "がいとう"
+        ],
+        [
+          "に ",
+          null
+        ],
+        [
+          "照",
+          "て"
+        ],
+        [
+          "らされて ",
+          null
+        ],
+        [
+          "影",
+          "かげ"
+        ],
+        [
+          "ができている",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "街灯に ",
+          "start": 174.42,
+          "end": 175.36
+        },
+        {
+          "text": "照らされて ",
+          "start": 176.04,
+          "end": 176.98
+        },
+        {
+          "text": "影が",
+          "start": 177.28,
+          "end": 177.82
+        },
+        {
+          "text": "できている",
+          "start": 178.12,
+          "end": 179.52
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-22",
+      "text": "一人ぼっちさ",
+      "start": 180.56,
+      "end": 184.3,
+      "translations": {
+        "en": "I'm all alone."
+      },
+      "furigana": [
+        [
+          "一人",
+          "ひとり"
+        ],
+        [
+          "ぼっちさ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "一人",
+          "start": 180.56,
+          "end": 181.9
+        },
+        {
+          "text": "ぼっちさ",
+          "start": 182.62,
+          "end": 184.16
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-23",
+      "text": "遠くへと 消えていく ぼくを置いてって",
+      "start": 184.3,
+      "end": 189.84,
+      "translations": {
+        "en": "You fade into the distance, leaving me behind."
+      },
+      "furigana": [
+        [
+          "遠",
+          "とお"
+        ],
+        [
+          "くへと ",
+          null
+        ],
+        [
+          "消",
+          "き"
+        ],
+        [
+          "えていく ぼくを",
+          null
+        ],
+        [
+          "置",
+          "お"
+        ],
+        [
+          "いてって",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "遠くへと ",
+          "start": 184.3,
+          "end": 185.24
+        },
+        {
+          "text": "消えていく ",
+          "start": 185.74,
+          "end": 186.88
+        },
+        {
+          "text": "ぼくを",
+          "start": 187.38,
+          "end": 188.1
+        },
+        {
+          "text": "置いてって",
+          "start": 188.26,
+          "end": 189.34
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-24",
+      "text": "完全に また今度 夜が滲んでいく",
+      "start": 190.84,
+      "end": 197.24,
+      "translations": {
+        "en": "It's really goodbye until next time; the night blurs through my tears."
+      },
+      "furigana": [
+        [
+          "完全",
+          "かんぜん"
+        ],
+        [
+          "に また",
+          null
+        ],
+        [
+          "今度",
+          "こんど"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "夜",
+          "よる"
+        ],
+        [
+          "が",
+          null
+        ],
+        [
+          "滲",
+          "にじ"
+        ],
+        [
+          "んでいく",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "完全に ",
+          "start": 190.84,
+          "end": 191.8
+        },
+        {
+          "text": "また今度 ",
+          "start": 192.28,
+          "end": 193.42
+        },
+        {
+          "text": "夜が",
+          "start": 193.72,
+          "end": 194.3
+        },
+        {
+          "text": "滲んでいく",
+          "start": 194.58,
+          "end": 196.74
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-25",
+      "text": "泣いちゃだめ 泣いちゃだめ",
+      "start": 197.48,
+      "end": 200.43,
+      "translations": {
+        "en": "Don't cry. Don't cry."
+      },
+      "furigana": [
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ ",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "泣いちゃ",
+          "start": 197.48,
+          "end": 198
+        },
+        {
+          "text": "だめ ",
+          "start": 198.12,
+          "end": 198.44
+        },
+        {
+          "text": "泣いちゃ",
+          "start": 199.16,
+          "end": 199.68
+        },
+        {
+          "text": "だめ",
+          "start": 199.78,
+          "end": 200.1
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-26",
+      "text": "でもホントは言いたいよ",
+      "start": 200.43,
+      "end": 203.09,
+      "translations": {
+        "en": "But what I really want to say is,"
+      },
+      "furigana": [
+        [
+          "でもホントは",
+          null
+        ],
+        [
+          "言",
+          "い"
+        ],
+        [
+          "いたいよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "でも",
+          "start": 200.43,
+          "end": 200.71
+        },
+        {
+          "text": "ホントは",
+          "start": 200.87,
+          "end": 201.55
+        },
+        {
+          "text": "言いたいよ",
+          "start": 201.75,
+          "end": 202.59
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-27",
+      "text": "「いかないで」",
+      "start": 203.8,
+      "end": 207.24,
+      "translations": {
+        "en": "“Don't go.”"
+      },
+      "furigana": [
+        [
+          "「いかないで」",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "「いか",
+          "start": 203.8,
+          "end": 204.28
+        },
+        {
+          "text": "ない",
+          "start": 204.9,
+          "end": 205.82
+        },
+        {
+          "text": "で」",
+          "start": 206.6,
+          "end": 206.74
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-28",
+      "text": "泣いちゃだめ 泣いちゃだめ",
+      "start": 207.44,
+      "end": 210.31,
+      "translations": {
+        "en": "Don't cry. Don't cry."
+      },
+      "furigana": [
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ ",
+          null
+        ],
+        [
+          "泣",
+          "な"
+        ],
+        [
+          "いちゃだめ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "泣いちゃ",
+          "start": 207.44,
+          "end": 207.96
+        },
+        {
+          "text": "だめ ",
+          "start": 208.06,
+          "end": 208.36
+        },
+        {
+          "text": "泣いちゃ",
+          "start": 209.1,
+          "end": 209.58
+        },
+        {
+          "text": "だめ",
+          "start": 209.68,
+          "end": 210.02
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-29",
+      "text": "でもホントは言いたいよ",
+      "start": 210.31,
+      "end": 212.99,
+      "translations": {
+        "en": "But what I really want to say is,"
+      },
+      "furigana": [
+        [
+          "でもホントは",
+          null
+        ],
+        [
+          "言",
+          "い"
+        ],
+        [
+          "いたいよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "でも",
+          "start": 210.31,
+          "end": 210.59
+        },
+        {
+          "text": "ホントは",
+          "start": 210.75,
+          "end": 211.45
+        },
+        {
+          "text": "言いたいよ",
+          "start": 211.65,
+          "end": 212.49
+        }
+      ]
+    },
+    {
+      "id": "ikanaide-30",
+      "text": "「いかないで」",
+      "start": 213.93,
+      "end": 216.81,
+      "translations": {
+        "en": "“Don't go.”"
+      },
+      "furigana": [
+        [
+          "「いかないで」",
+          null
+        ]
+      ]
+    }
+  ]
+}
