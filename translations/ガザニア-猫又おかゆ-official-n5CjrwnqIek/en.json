@@ -1,0 +1,3471 @@
+{
+  "schemaVersion": 5,
+  "videoId": "n5CjrwnqIek",
+  "videoUrl": "https://www.youtube.com/watch?v=n5CjrwnqIek",
+  "videoTitle": "ガザニア / 猫又おかゆ ( official )",
+  "title": "YouTube",
+  "artist": "",
+  "originalLanguage": "ja",
+  "translationLanguage": "en",
+  "offset": 0,
+  "furiganaEnabled": true,
+  "display": {
+    "sweepColor": "#f472b6"
+  },
+  "source": null,
+  "blocks": [
+    {
+      "id": "gazania-01",
+      "text": "愛したくて愛してるの",
+      "start": 32.3,
+      "end": 35.77,
+      "translations": {
+        "en": "I love you because I want to."
+      },
+      "furigana": [
+        [
+          "愛",
+          "あい"
+        ],
+        [
+          "したくて",
+          null
+        ],
+        [
+          "愛",
+          "あい"
+        ],
+        [
+          "してるの",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "愛",
+          "start": 32.3,
+          "end": 32.94
+        },
+        {
+          "text": "し",
+          "start": 32.94,
+          "end": 33.2
+        },
+        {
+          "text": "た",
+          "start": 33.2,
+          "end": 33.4
+        },
+        {
+          "text": "く",
+          "start": 33.4,
+          "end": 33.62
+        },
+        {
+          "text": "て",
+          "start": 33.62,
+          "end": 34.12
+        },
+        {
+          "text": "愛",
+          "start": 34.12,
+          "end": 34.68
+        },
+        {
+          "text": "し",
+          "start": 34.68,
+          "end": 34.92
+        },
+        {
+          "text": "て",
+          "start": 34.92,
+          "end": 35.16
+        },
+        {
+          "text": "る",
+          "start": 35.16,
+          "end": 35.36
+        },
+        {
+          "text": "の",
+          "start": 35.36,
+          "end": 35.73
+        }
+      ]
+    },
+    {
+      "id": "gazania-02",
+      "text": "其れを解って",
+      "start": 35.77,
+      "end": 38.63,
+      "translations": {
+        "en": "Please understand that."
+      },
+      "furigana": [
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "れを",
+          null
+        ],
+        [
+          "解",
+          "わか"
+        ],
+        [
+          "って",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "其",
+          "start": 35.77,
+          "end": 36.25
+        },
+        {
+          "text": "れ",
+          "start": 36.25,
+          "end": 36.53
+        },
+        {
+          "text": "を",
+          "start": 36.53,
+          "end": 36.65
+        },
+        {
+          "text": "解っ",
+          "start": 36.65,
+          "end": 37.53
+        },
+        {
+          "text": "て",
+          "start": 37.53,
+          "end": 38.13
+        }
+      ]
+    },
+    {
+      "id": "gazania-03",
+      "text": "牴牾しい言葉なら",
+      "start": 38.807,
+      "end": 42.21,
+      "translations": {
+        "en": "If all you have are words that leave me frustrated,"
+      },
+      "furigana": [
+        [
+          "牴牾",
+          "もどか"
+        ],
+        [
+          "しい",
+          null
+        ],
+        [
+          "言葉",
+          "ことば"
+        ],
+        [
+          "なら",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "牴牾",
+          "start": 38.807,
+          "end": 39.407
+        },
+        {
+          "text": "し",
+          "start": 39.407,
+          "end": 39.501
+        },
+        {
+          "text": "い",
+          "start": 39.501,
+          "end": 40.528
+        },
+        {
+          "text": "言",
+          "start": 40.528,
+          "end": 40.968
+        },
+        {
+          "text": "葉",
+          "start": 40.968,
+          "end": 41.167
+        },
+        {
+          "text": "な",
+          "start": 41.167,
+          "end": 41.407
+        },
+        {
+          "text": "ら",
+          "start": 41.407,
+          "end": 41.71
+        }
+      ]
+    },
+    {
+      "id": "gazania-04",
+      "text": "此れっ切りにしてよね",
+      "start": 42.256,
+      "end": 46.16,
+      "translations": {
+        "en": "let this be the last time."
+      },
+      "furigana": [
+        [
+          "此",
+          "こ"
+        ],
+        [
+          "れっ",
+          null
+        ],
+        [
+          "切",
+          "き"
+        ],
+        [
+          "りにしてよね",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "此",
+          "start": 42.256,
+          "end": 42.496
+        },
+        {
+          "text": "れっ",
+          "start": 42.496,
+          "end": 42.896
+        },
+        {
+          "text": "切",
+          "start": 42.896,
+          "end": 43.356
+        },
+        {
+          "text": "り",
+          "start": 43.356,
+          "end": 43.576
+        },
+        {
+          "text": "に",
+          "start": 43.576,
+          "end": 43.956
+        },
+        {
+          "text": "し",
+          "start": 43.956,
+          "end": 44.196
+        },
+        {
+          "text": "て",
+          "start": 44.196,
+          "end": 44.416
+        },
+        {
+          "text": "よ",
+          "start": 44.416,
+          "end": 45.696
+        },
+        {
+          "text": "ね",
+          "start": 45.696,
+          "end": 46.016
+        }
+      ]
+    },
+    {
+      "id": "gazania-05",
+      "text": "愛したくて許したのよ",
+      "start": 46.16,
+      "end": 49.581,
+      "translations": {
+        "en": "I forgave you because I wanted to love you."
+      },
+      "furigana": [
+        [
+          "愛",
+          "あい"
+        ],
+        [
+          "したくて",
+          null
+        ],
+        [
+          "許",
+          "ゆる"
+        ],
+        [
+          "したのよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "愛",
+          "start": 46.16,
+          "end": 46.752
+        },
+        {
+          "text": "し",
+          "start": 46.752,
+          "end": 46.992
+        },
+        {
+          "text": "た",
+          "start": 46.992,
+          "end": 47.212
+        },
+        {
+          "text": "く",
+          "start": 47.212,
+          "end": 47.432
+        },
+        {
+          "text": "て",
+          "start": 47.432,
+          "end": 47.912
+        },
+        {
+          "text": "許",
+          "start": 47.912,
+          "end": 48.492
+        },
+        {
+          "text": "し",
+          "start": 48.492,
+          "end": 48.732
+        },
+        {
+          "text": "た",
+          "start": 48.732,
+          "end": 48.952
+        },
+        {
+          "text": "の",
+          "start": 48.952,
+          "end": 49.172
+        },
+        {
+          "text": "よ",
+          "start": 49.172,
+          "end": 49.416
+        }
+      ]
+    },
+    {
+      "id": "gazania-06",
+      "text": "其れをせしめて",
+      "start": 49.581,
+      "end": 52.53,
+      "translations": {
+        "en": "You took advantage of that."
+      },
+      "furigana": [
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "れをせしめて",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "其",
+          "start": 49.581,
+          "end": 49.861
+        },
+        {
+          "text": "れ",
+          "start": 49.861,
+          "end": 50.064
+        },
+        {
+          "text": "を",
+          "start": 50.064,
+          "end": 50.441
+        },
+        {
+          "text": "せ",
+          "start": 50.441,
+          "end": 50.641
+        },
+        {
+          "text": "し",
+          "start": 50.641,
+          "end": 51.1
+        },
+        {
+          "text": "め",
+          "start": 51.1,
+          "end": 51.34
+        },
+        {
+          "text": "て",
+          "start": 51.34,
+          "end": 52.03
+        }
+      ]
+    },
+    {
+      "id": "gazania-07",
+      "text": "小賢しい言い訳ね",
+      "start": 52.611,
+      "end": 56.073,
+      "translations": {
+        "en": "What a clever little excuse."
+      },
+      "furigana": [
+        [
+          "小賢",
+          "こざか"
+        ],
+        [
+          "しい",
+          null
+        ],
+        [
+          "言",
+          "い"
+        ],
+        [
+          "い",
+          null
+        ],
+        [
+          "訳",
+          "わけ"
+        ],
+        [
+          "ね",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "小賢",
+          "start": 52.611,
+          "end": 53.211
+        },
+        {
+          "text": "し",
+          "start": 53.211,
+          "end": 53.316
+        },
+        {
+          "text": "い",
+          "start": 53.316,
+          "end": 54.431
+        },
+        {
+          "text": "言",
+          "start": 54.431,
+          "end": 54.631
+        },
+        {
+          "text": "い",
+          "start": 54.631,
+          "end": 54.771
+        },
+        {
+          "text": "訳",
+          "start": 54.771,
+          "end": 55.231
+        },
+        {
+          "text": "ね",
+          "start": 55.231,
+          "end": 56.03
+        }
+      ]
+    },
+    {
+      "id": "gazania-08",
+      "text": "馬鹿にしないでよ",
+      "start": 56.073,
+      "end": 59.51,
+      "translations": {
+        "en": "Don’t take me for a fool."
+      },
+      "furigana": [
+        [
+          "馬鹿",
+          "ばか"
+        ],
+        [
+          "にしないでよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "馬",
+          "start": 56.073,
+          "end": 56.273
+        },
+        {
+          "text": "鹿",
+          "start": 56.273,
+          "end": 56.513
+        },
+        {
+          "text": "に",
+          "start": 56.513,
+          "end": 57.171
+        },
+        {
+          "text": "し",
+          "start": 57.171,
+          "end": 57.409
+        },
+        {
+          "text": "な",
+          "start": 57.409,
+          "end": 57.613
+        },
+        {
+          "text": "い",
+          "start": 57.613,
+          "end": 57.933
+        },
+        {
+          "text": "で",
+          "start": 57.933,
+          "end": 58.253
+        },
+        {
+          "text": "よ",
+          "start": 58.253,
+          "end": 59.09
+        }
+      ]
+    },
+    {
+      "id": "gazania-09",
+      "text": "徒ならぬ雰囲気と",
+      "start": 59.51,
+      "end": 63.06,
+      "translations": {
+        "en": "I can tell something’s in the air,"
+      },
+      "furigana": [
+        [
+          "徒",
+          "ただ"
+        ],
+        [
+          "ならぬ",
+          null
+        ],
+        [
+          "雰囲気",
+          "ふんいき"
+        ],
+        [
+          "と",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "徒",
+          "start": 59.51,
+          "end": 59.97
+        },
+        {
+          "text": "な",
+          "start": 59.97,
+          "end": 60.17
+        },
+        {
+          "text": "ら",
+          "start": 60.17,
+          "end": 60.81
+        },
+        {
+          "text": "ぬ",
+          "start": 60.81,
+          "end": 61.19
+        },
+        {
+          "text": "雰",
+          "start": 61.19,
+          "end": 61.5
+        },
+        {
+          "text": "囲",
+          "start": 61.5,
+          "end": 61.91
+        },
+        {
+          "text": "気",
+          "start": 61.91,
+          "end": 62.55
+        },
+        {
+          "text": "と",
+          "start": 62.55,
+          "end": 63.051
+        }
+      ]
+    },
+    {
+      "id": "gazania-10",
+      "text": "いの一番に解るのよ",
+      "start": 63.06,
+      "end": 66.523,
+      "translations": {
+        "en": "and I’m the first to sense it,"
+      },
+      "furigana": [
+        [
+          "いの",
+          null
+        ],
+        [
+          "一番",
+          "いちばん"
+        ],
+        [
+          "に",
+          null
+        ],
+        [
+          "解",
+          "わか"
+        ],
+        [
+          "るのよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "い",
+          "start": 63.06,
+          "end": 63.2
+        },
+        {
+          "text": "の",
+          "start": 63.2,
+          "end": 63.52
+        },
+        {
+          "text": "一",
+          "start": 63.52,
+          "end": 64.28
+        },
+        {
+          "text": "番",
+          "start": 64.28,
+          "end": 64.553
+        },
+        {
+          "text": "に",
+          "start": 64.553,
+          "end": 64.7
+        },
+        {
+          "text": "解",
+          "start": 64.7,
+          "end": 65.16
+        },
+        {
+          "text": "る",
+          "start": 65.16,
+          "end": 65.34
+        },
+        {
+          "text": "の",
+          "start": 65.34,
+          "end": 65.98
+        },
+        {
+          "text": "よ",
+          "start": 65.98,
+          "end": 66.282
+        }
+      ]
+    },
+    {
+      "id": "gazania-11",
+      "text": "いとも簡単に",
+      "start": 66.523,
+      "end": 72.506,
+      "translations": {
+        "en": "without even trying."
+      },
+      "furigana": [
+        [
+          "いとも",
+          null
+        ],
+        [
+          "簡単",
+          "かんたん"
+        ],
+        [
+          "に",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "い",
+          "start": 66.523,
+          "end": 66.644
+        },
+        {
+          "text": "と",
+          "start": 66.644,
+          "end": 66.844
+        },
+        {
+          "text": "も",
+          "start": 66.844,
+          "end": 68.383
+        },
+        {
+          "text": "簡",
+          "start": 68.383,
+          "end": 69.444
+        },
+        {
+          "text": "単",
+          "start": 69.444,
+          "end": 70.284
+        },
+        {
+          "text": "に",
+          "start": 70.284,
+          "end": 72.006
+        }
+      ]
+    },
+    {
+      "id": "gazania-12",
+      "text": "紅いガザニアが",
+      "start": 72.778,
+      "end": 77.452,
+      "translations": {
+        "en": "A red gazania"
+      },
+      "furigana": [
+        [
+          "紅",
+          "あか"
+        ],
+        [
+          "いガザニアが",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "紅",
+          "start": 72.778,
+          "end": 73.698
+        },
+        {
+          "text": "い",
+          "start": 73.698,
+          "end": 73.978
+        },
+        {
+          "text": "ガ",
+          "start": 73.978,
+          "end": 74.618
+        },
+        {
+          "text": "ザ",
+          "start": 74.618,
+          "end": 75.278
+        },
+        {
+          "text": "ニ",
+          "start": 75.278,
+          "end": 75.819
+        },
+        {
+          "text": "ア",
+          "start": 75.819,
+          "end": 76.63
+        },
+        {
+          "text": "が",
+          "start": 76.63,
+          "end": 77.307
+        }
+      ]
+    },
+    {
+      "id": "gazania-13",
+      "text": "咲いています",
+      "start": 77.452,
+      "end": 80.748,
+      "translations": {
+        "en": "is in bloom."
+      },
+      "furigana": [
+        [
+          "咲",
+          "さ"
+        ],
+        [
+          "いています",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "咲",
+          "start": 77.452,
+          "end": 78.196
+        },
+        {
+          "text": "い",
+          "start": 78.196,
+          "end": 78.736
+        },
+        {
+          "text": "て",
+          "start": 78.736,
+          "end": 79.276
+        },
+        {
+          "text": "い",
+          "start": 79.276,
+          "end": 79.796
+        },
+        {
+          "text": "ま",
+          "start": 79.796,
+          "end": 80.016
+        },
+        {
+          "text": "す",
+          "start": 80.016,
+          "end": 80.34
+        }
+      ]
+    },
+    {
+      "id": "gazania-14",
+      "text": "嗚呼 花弁に触れた",
+      "start": 80.748,
+      "end": 84.183,
+      "translations": {
+        "en": "Ah, I touched its petals,"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "花弁",
+          "はなびら"
+        ],
+        [
+          "に",
+          null
+        ],
+        [
+          "触",
+          "ふ"
+        ],
+        [
+          "れた",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 80.748,
+          "end": 81.528
+        },
+        {
+          "text": "花弁",
+          "start": 81.528,
+          "end": 82.508
+        },
+        {
+          "text": "に",
+          "start": 82.508,
+          "end": 83.228
+        },
+        {
+          "text": "触",
+          "start": 83.228,
+          "end": 83.348
+        },
+        {
+          "text": "れ",
+          "start": 83.348,
+          "end": 83.488
+        },
+        {
+          "text": "た",
+          "start": 83.488,
+          "end": 83.8
+        }
+      ]
+    },
+    {
+      "id": "gazania-15",
+      "text": "落ちない様に",
+      "start": 84.183,
+      "end": 87.19,
+      "translations": {
+        "en": "careful they wouldn’t fall."
+      },
+      "furigana": [
+        [
+          "落",
+          "お"
+        ],
+        [
+          "ちない",
+          null
+        ],
+        [
+          "様",
+          "よう"
+        ],
+        [
+          "に",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "落",
+          "start": 84.183,
+          "end": 84.323
+        },
+        {
+          "text": "ち",
+          "start": 84.323,
+          "end": 84.784
+        },
+        {
+          "text": "な",
+          "start": 84.784,
+          "end": 85.044
+        },
+        {
+          "text": "い",
+          "start": 85.044,
+          "end": 85.444
+        },
+        {
+          "text": "様",
+          "start": 85.444,
+          "end": 85.864
+        },
+        {
+          "text": "に",
+          "start": 85.864,
+          "end": 86.69
+        }
+      ]
+    },
+    {
+      "id": "gazania-16",
+      "text": "艶やかな街並み",
+      "start": 87.222,
+      "end": 91.263,
+      "translations": {
+        "en": "These dazzling city streets,"
+      },
+      "furigana": [
+        [
+          "艶",
+          "あで"
+        ],
+        [
+          "やかな",
+          null
+        ],
+        [
+          "街並",
+          "まちな"
+        ],
+        [
+          "み",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "艶",
+          "start": 87.222,
+          "end": 87.376
+        },
+        {
+          "text": "や",
+          "start": 87.376,
+          "end": 87.822
+        },
+        {
+          "text": "か",
+          "start": 87.822,
+          "end": 88.442
+        },
+        {
+          "text": "な",
+          "start": 88.442,
+          "end": 89.082
+        },
+        {
+          "text": "街",
+          "start": 89.082,
+          "end": 90.162
+        },
+        {
+          "text": "並",
+          "start": 90.162,
+          "end": 90.401
+        },
+        {
+          "text": "み",
+          "start": 90.401,
+          "end": 90.882
+        }
+      ]
+    },
+    {
+      "id": "gazania-17",
+      "text": "馴染めないまま",
+      "start": 91.263,
+      "end": 94.575,
+      "translations": {
+        "en": "and I still feel out of place."
+      },
+      "furigana": [
+        [
+          "馴染",
+          "なじ"
+        ],
+        [
+          "めないまま",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "馴染",
+          "start": 91.263,
+          "end": 92.543
+        },
+        {
+          "text": "め",
+          "start": 92.543,
+          "end": 92.963
+        },
+        {
+          "text": "ない",
+          "start": 92.963,
+          "end": 93.623
+        },
+        {
+          "text": "ま",
+          "start": 93.623,
+          "end": 93.862
+        },
+        {
+          "text": "ま",
+          "start": 93.862,
+          "end": 94.245
+        }
+      ]
+    },
+    {
+      "id": "gazania-18",
+      "text": "嗚呼 貴方の傍らに",
+      "start": 94.575,
+      "end": 97.707,
+      "translations": {
+        "en": "Ah, here by your side,"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "貴方",
+          "あなた"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "傍",
+          "かたわ"
+        ],
+        [
+          "らに",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 94.575,
+          "end": 95.415
+        },
+        {
+          "text": "貴方",
+          "start": 95.415,
+          "end": 95.995
+        },
+        {
+          "text": "の",
+          "start": 95.995,
+          "end": 96.215
+        },
+        {
+          "text": "傍",
+          "start": 96.215,
+          "end": 97.215
+        },
+        {
+          "text": "ら",
+          "start": 97.215,
+          "end": 97.315
+        },
+        {
+          "text": "に",
+          "start": 97.315,
+          "end": 97.648
+        }
+      ]
+    },
+    {
+      "id": "gazania-19",
+      "text": "未だ置いておいて",
+      "start": 97.707,
+      "end": 102.74,
+      "translations": {
+        "en": "let me stay a little longer."
+      },
+      "furigana": [
+        [
+          "未",
+          "ま"
+        ],
+        [
+          "だ",
+          null
+        ],
+        [
+          "置",
+          "お"
+        ],
+        [
+          "いておいて",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "未",
+          "start": 97.707,
+          "end": 97.947
+        },
+        {
+          "text": "だ",
+          "start": 97.947,
+          "end": 98.351
+        },
+        {
+          "text": "置",
+          "start": 98.351,
+          "end": 98.666
+        },
+        {
+          "text": "い",
+          "start": 98.666,
+          "end": 98.987
+        },
+        {
+          "text": "て",
+          "start": 98.987,
+          "end": 99.306
+        },
+        {
+          "text": "お",
+          "start": 99.306,
+          "end": 99.526
+        },
+        {
+          "text": "い",
+          "start": 99.526,
+          "end": 99.751
+        },
+        {
+          "text": "て",
+          "start": 99.751,
+          "end": 102.24
+        }
+      ]
+    },
+    {
+      "id": "gazania-20",
+      "text": "見て呉れでも 見てくれたら",
+      "start": 113.471,
+      "end": 116.906,
+      "translations": {
+        "en": "If you took a look at me, even just at my face,"
+      },
+      "furigana": [
+        [
+          "見",
+          "み"
+        ],
+        [
+          "て",
+          null
+        ],
+        [
+          "呉",
+          "く"
+        ],
+        [
+          "れでも ",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "てくれたら",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "見",
+          "start": 113.471,
+          "end": 113.911
+        },
+        {
+          "text": "て",
+          "start": 113.911,
+          "end": 114.131
+        },
+        {
+          "text": "呉",
+          "start": 114.131,
+          "end": 114.371
+        },
+        {
+          "text": "れ",
+          "start": 114.371,
+          "end": 114.551
+        },
+        {
+          "text": "で",
+          "start": 114.551,
+          "end": 114.791
+        },
+        {
+          "text": "も ",
+          "start": 114.791,
+          "end": 115.211
+        },
+        {
+          "text": "見",
+          "start": 115.211,
+          "end": 115.651
+        },
+        {
+          "text": "て",
+          "start": 115.651,
+          "end": 115.851
+        },
+        {
+          "text": "く",
+          "start": 115.851,
+          "end": 116.091
+        },
+        {
+          "text": "れ",
+          "start": 116.091,
+          "end": 116.291
+        },
+        {
+          "text": "た",
+          "start": 116.291,
+          "end": 116.531
+        },
+        {
+          "text": "ら",
+          "start": 116.531,
+          "end": 116.757
+        }
+      ]
+    },
+    {
+      "id": "gazania-21",
+      "text": "直ぐに解るから",
+      "start": 116.906,
+      "end": 119.675,
+      "translations": {
+        "en": "you’d understand right away."
+      },
+      "furigana": [
+        [
+          "直",
+          "す"
+        ],
+        [
+          "ぐに",
+          null
+        ],
+        [
+          "解",
+          "わか"
+        ],
+        [
+          "るから",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "直",
+          "start": 116.906,
+          "end": 117.346
+        },
+        {
+          "text": "ぐ",
+          "start": 117.346,
+          "end": 117.606
+        },
+        {
+          "text": "に",
+          "start": 117.606,
+          "end": 117.785
+        },
+        {
+          "text": "解",
+          "start": 117.785,
+          "end": 118.246
+        },
+        {
+          "text": "る",
+          "start": 118.246,
+          "end": 118.445
+        },
+        {
+          "text": "か",
+          "start": 118.445,
+          "end": 118.706
+        },
+        {
+          "text": "ら",
+          "start": 118.706,
+          "end": 119.175
+        }
+      ]
+    },
+    {
+      "id": "gazania-22",
+      "text": "其れ丈で 此れ丈で",
+      "start": 119.935,
+      "end": 123.418,
+      "translations": {
+        "en": "Just that much, just this much"
+      },
+      "furigana": [
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "れ",
+          null
+        ],
+        [
+          "丈",
+          "だけ"
+        ],
+        [
+          "で ",
+          null
+        ],
+        [
+          "此",
+          "こ"
+        ],
+        [
+          "れ",
+          null
+        ],
+        [
+          "丈",
+          "だけ"
+        ],
+        [
+          "で",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "其",
+          "start": 119.935,
+          "end": 120.175
+        },
+        {
+          "text": "れ",
+          "start": 120.175,
+          "end": 120.395
+        },
+        {
+          "text": "丈",
+          "start": 120.395,
+          "end": 120.835
+        },
+        {
+          "text": "で ",
+          "start": 120.835,
+          "end": 121.675
+        },
+        {
+          "text": "此",
+          "start": 121.675,
+          "end": 121.915
+        },
+        {
+          "text": "れ",
+          "start": 121.915,
+          "end": 122.115
+        },
+        {
+          "text": "丈",
+          "start": 122.115,
+          "end": 122.555
+        },
+        {
+          "text": "で",
+          "start": 122.555,
+          "end": 123.252
+        }
+      ]
+    },
+    {
+      "id": "gazania-23",
+      "text": "満たされる筈なのに",
+      "start": 123.418,
+      "end": 127.278,
+      "translations": {
+        "en": "ought to be enough for me."
+      },
+      "furigana": [
+        [
+          "満",
+          "み"
+        ],
+        [
+          "たされる",
+          null
+        ],
+        [
+          "筈",
+          "はず"
+        ],
+        [
+          "なのに",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "満",
+          "start": 123.418,
+          "end": 123.618
+        },
+        {
+          "text": "た",
+          "start": 123.618,
+          "end": 123.819
+        },
+        {
+          "text": "さ",
+          "start": 123.819,
+          "end": 124.079
+        },
+        {
+          "text": "れ",
+          "start": 124.079,
+          "end": 124.484
+        },
+        {
+          "text": "る",
+          "start": 124.484,
+          "end": 124.698
+        },
+        {
+          "text": "筈",
+          "start": 124.698,
+          "end": 125.338
+        },
+        {
+          "text": "な",
+          "start": 125.338,
+          "end": 125.579
+        },
+        {
+          "text": "の",
+          "start": 125.579,
+          "end": 126.772
+        },
+        {
+          "text": "に",
+          "start": 126.772,
+          "end": 127.055
+        }
+      ]
+    },
+    {
+      "id": "gazania-24",
+      "text": "其の髪の毛 其の瞼も",
+      "start": 127.278,
+      "end": 130.744,
+      "translations": {
+        "en": "Your hair, your eyelids,"
+      },
+      "furigana": [
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "髪",
+          "かみ"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "毛",
+          "け"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "瞼",
+          "まぶた"
+        ],
+        [
+          "も",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "其",
+          "start": 127.278,
+          "end": 127.718
+        },
+        {
+          "text": "の",
+          "start": 127.718,
+          "end": 127.938
+        },
+        {
+          "text": "髪",
+          "start": 127.938,
+          "end": 128.358
+        },
+        {
+          "text": "の",
+          "start": 128.358,
+          "end": 128.578
+        },
+        {
+          "text": "毛 ",
+          "start": 128.578,
+          "end": 128.998
+        },
+        {
+          "text": "其",
+          "start": 128.998,
+          "end": 129.438
+        },
+        {
+          "text": "の",
+          "start": 129.438,
+          "end": 129.658
+        },
+        {
+          "text": "瞼",
+          "start": 129.658,
+          "end": 130.338
+        },
+        {
+          "text": "も",
+          "start": 130.338,
+          "end": 130.74
+        }
+      ]
+    },
+    {
+      "id": "gazania-25",
+      "text": "其の唇にも",
+      "start": 130.744,
+      "end": 133.66,
+      "translations": {
+        "en": "and those lips of yours, too."
+      },
+      "furigana": [
+        [
+          "其",
+          "そ"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "唇",
+          "くちびる"
+        ],
+        [
+          "にも",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "其",
+          "start": 130.744,
+          "end": 131.184
+        },
+        {
+          "text": "の",
+          "start": 131.184,
+          "end": 131.383
+        },
+        {
+          "text": "唇",
+          "start": 131.383,
+          "end": 132.244
+        },
+        {
+          "text": "に",
+          "start": 132.244,
+          "end": 132.483
+        },
+        {
+          "text": "も",
+          "start": 132.483,
+          "end": 133.16
+        }
+      ]
+    },
+    {
+      "id": "gazania-26",
+      "text": "触れたいわ触れたいの",
+      "start": 133.745,
+      "end": 137.303,
+      "translations": {
+        "en": "I want to touch them. I really do."
+      },
+      "furigana": [
+        [
+          "触",
+          "ふ"
+        ],
+        [
+          "れたいわ",
+          null
+        ],
+        [
+          "触",
+          "ふ"
+        ],
+        [
+          "れたいの",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "触",
+          "start": 133.745,
+          "end": 133.985
+        },
+        {
+          "text": "れ",
+          "start": 133.985,
+          "end": 134.185
+        },
+        {
+          "text": "た",
+          "start": 134.185,
+          "end": 134.485
+        },
+        {
+          "text": "い",
+          "start": 134.485,
+          "end": 134.645
+        },
+        {
+          "text": "わ",
+          "start": 134.645,
+          "end": 135.485
+        },
+        {
+          "text": "触",
+          "start": 135.485,
+          "end": 135.725
+        },
+        {
+          "text": "れ",
+          "start": 135.725,
+          "end": 135.925
+        },
+        {
+          "text": "た",
+          "start": 135.925,
+          "end": 136.225
+        },
+        {
+          "text": "い",
+          "start": 136.225,
+          "end": 136.385
+        },
+        {
+          "text": "の",
+          "start": 136.385,
+          "end": 137.085
+        }
+      ]
+    },
+    {
+      "id": "gazania-27",
+      "text": "今直ぐ抱き締めて",
+      "start": 137.303,
+      "end": 140.61,
+      "translations": {
+        "en": "Hold me tight, right now."
+      },
+      "furigana": [
+        [
+          "今",
+          "いま"
+        ],
+        [
+          "直",
+          "す"
+        ],
+        [
+          "ぐ",
+          null
+        ],
+        [
+          "抱",
+          "だ"
+        ],
+        [
+          "き",
+          null
+        ],
+        [
+          "締",
+          "し"
+        ],
+        [
+          "めて",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "今",
+          "start": 137.303,
+          "end": 137.603
+        },
+        {
+          "text": "直",
+          "start": 137.603,
+          "end": 137.863
+        },
+        {
+          "text": "ぐ",
+          "start": 137.863,
+          "end": 138.523
+        },
+        {
+          "text": "抱",
+          "start": 138.523,
+          "end": 138.723
+        },
+        {
+          "text": "き",
+          "start": 138.723,
+          "end": 138.903
+        },
+        {
+          "text": "締",
+          "start": 138.903,
+          "end": 139.143
+        },
+        {
+          "text": "め",
+          "start": 139.143,
+          "end": 139.383
+        },
+        {
+          "text": "て",
+          "start": 139.383,
+          "end": 140.11
+        }
+      ]
+    },
+    {
+      "id": "gazania-28",
+      "text": "隠れていく太陽が",
+      "start": 140.689,
+      "end": 144.222,
+      "translations": {
+        "en": "The sun slipping out of sight—"
+      },
+      "furigana": [
+        [
+          "隠",
+          "かく"
+        ],
+        [
+          "れていく",
+          null
+        ],
+        [
+          "太陽",
+          "たいよう"
+        ],
+        [
+          "が",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "隠",
+          "start": 140.689,
+          "end": 141.129
+        },
+        {
+          "text": "れ",
+          "start": 141.129,
+          "end": 141.351
+        },
+        {
+          "text": "ていく",
+          "start": 141.351,
+          "end": 142.409
+        },
+        {
+          "text": "太",
+          "start": 142.409,
+          "end": 143.083
+        },
+        {
+          "text": "陽",
+          "start": 143.083,
+          "end": 143.708
+        },
+        {
+          "text": "が",
+          "start": 143.708,
+          "end": 144.11
+        }
+      ]
+    },
+    {
+      "id": "gazania-29",
+      "text": "疎ましく見えたのよ",
+      "start": 144.222,
+      "end": 147.577,
+      "translations": {
+        "en": "I resented it."
+      },
+      "furigana": [
+        [
+          "疎",
+          "うと"
+        ],
+        [
+          "ましく",
+          null
+        ],
+        [
+          "見",
+          "み"
+        ],
+        [
+          "えたのよ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "疎",
+          "start": 144.222,
+          "end": 144.542
+        },
+        {
+          "text": "ま",
+          "start": 144.542,
+          "end": 144.743
+        },
+        {
+          "text": "し",
+          "start": 144.743,
+          "end": 145.382
+        },
+        {
+          "text": "く",
+          "start": 145.382,
+          "end": 145.852
+        },
+        {
+          "text": "見",
+          "start": 145.852,
+          "end": 146.123
+        },
+        {
+          "text": "え",
+          "start": 146.123,
+          "end": 146.262
+        },
+        {
+          "text": "た",
+          "start": 146.262,
+          "end": 146.482
+        },
+        {
+          "text": "の",
+          "start": 146.482,
+          "end": 147.168
+        },
+        {
+          "text": "よ",
+          "start": 147.168,
+          "end": 147.48
+        }
+      ]
+    },
+    {
+      "id": "gazania-30",
+      "text": "独りで ねぇ 行かないで",
+      "start": 147.577,
+      "end": 153.575,
+      "translations": {
+        "en": "Please, don’t go off alone."
+      },
+      "furigana": [
+        [
+          "独",
+          "ひと"
+        ],
+        [
+          "りで ねぇ ",
+          null
+        ],
+        [
+          "行",
+          "い"
+        ],
+        [
+          "かないで",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "独",
+          "start": 147.577,
+          "end": 148.037
+        },
+        {
+          "text": "り",
+          "start": 148.037,
+          "end": 148.237
+        },
+        {
+          "text": "で ",
+          "start": 148.237,
+          "end": 149.537
+        },
+        {
+          "text": "ねぇ ",
+          "start": 149.537,
+          "end": 150.677
+        },
+        {
+          "text": "行",
+          "start": 150.677,
+          "end": 150.817
+        },
+        {
+          "text": "か",
+          "start": 150.817,
+          "end": 151.037
+        },
+        {
+          "text": "な",
+          "start": 151.037,
+          "end": 151.337
+        },
+        {
+          "text": "い",
+          "start": 151.337,
+          "end": 151.477
+        },
+        {
+          "text": "で",
+          "start": 151.477,
+          "end": 153.075
+        }
+      ]
+    },
+    {
+      "id": "gazania-31",
+      "text": "紅いガザニアが",
+      "start": 153.929,
+      "end": 158.584,
+      "translations": {
+        "en": "The red gazania"
+      },
+      "furigana": [
+        [
+          "紅",
+          "あか"
+        ],
+        [
+          "いガザニアが",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "紅",
+          "start": 153.929,
+          "end": 154.605
+        },
+        {
+          "text": "い",
+          "start": 154.605,
+          "end": 155.149
+        },
+        {
+          "text": "ガ",
+          "start": 155.149,
+          "end": 155.75
+        },
+        {
+          "text": "ザ",
+          "start": 155.75,
+          "end": 156.41
+        },
+        {
+          "text": "ニ",
+          "start": 156.41,
+          "end": 156.97
+        },
+        {
+          "text": "ア",
+          "start": 156.97,
+          "end": 157.75
+        },
+        {
+          "text": "が",
+          "start": 157.75,
+          "end": 158.54
+        }
+      ]
+    },
+    {
+      "id": "gazania-32",
+      "text": "閉じて往きます",
+      "start": 158.584,
+      "end": 161.9,
+      "translations": {
+        "en": "is closing up."
+      },
+      "furigana": [
+        [
+          "閉",
+          "と"
+        ],
+        [
+          "じて",
+          null
+        ],
+        [
+          "往",
+          "い"
+        ],
+        [
+          "きます",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "閉",
+          "start": 158.584,
+          "end": 159.225
+        },
+        {
+          "text": "じ",
+          "start": 159.225,
+          "end": 159.864
+        },
+        {
+          "text": "て",
+          "start": 159.864,
+          "end": 160.125
+        },
+        {
+          "text": "往",
+          "start": 160.125,
+          "end": 160.365
+        },
+        {
+          "text": "き",
+          "start": 160.365,
+          "end": 160.781
+        },
+        {
+          "text": "ま",
+          "start": 160.781,
+          "end": 161.165
+        },
+        {
+          "text": "す",
+          "start": 161.165,
+          "end": 161.825
+        }
+      ]
+    },
+    {
+      "id": "gazania-33",
+      "text": "嗚呼 物語を此処で",
+      "start": 161.9,
+      "end": 165.349,
+      "translations": {
+        "en": "Ah, as if our story"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "物語",
+          "ものがたり"
+        ],
+        [
+          "を",
+          null
+        ],
+        [
+          "此処",
+          "ここ"
+        ],
+        [
+          "で",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 161.9,
+          "end": 162.68
+        },
+        {
+          "text": "物",
+          "start": 162.68,
+          "end": 163.12
+        },
+        {
+          "text": "語",
+          "start": 163.12,
+          "end": 163.84
+        },
+        {
+          "text": "を",
+          "start": 163.84,
+          "end": 164.42
+        },
+        {
+          "text": "此処",
+          "start": 164.42,
+          "end": 164.66
+        },
+        {
+          "text": "で",
+          "start": 164.66,
+          "end": 164.96
+        }
+      ]
+    },
+    {
+      "id": "gazania-34",
+      "text": "終わらせる様に",
+      "start": 165.349,
+      "end": 168.376,
+      "translations": {
+        "en": "were coming to an end here."
+      },
+      "furigana": [
+        [
+          "終",
+          "お"
+        ],
+        [
+          "わらせる",
+          null
+        ],
+        [
+          "様",
+          "よう"
+        ],
+        [
+          "に",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "終",
+          "start": 165.349,
+          "end": 165.488
+        },
+        {
+          "text": "わ",
+          "start": 165.488,
+          "end": 165.929
+        },
+        {
+          "text": "ら",
+          "start": 165.929,
+          "end": 166.328
+        },
+        {
+          "text": "せ",
+          "start": 166.328,
+          "end": 166.589
+        },
+        {
+          "text": "る",
+          "start": 166.589,
+          "end": 166.788
+        },
+        {
+          "text": "様",
+          "start": 166.788,
+          "end": 167.029
+        },
+        {
+          "text": "に",
+          "start": 167.029,
+          "end": 168.065
+        }
+      ]
+    },
+    {
+      "id": "gazania-35",
+      "text": "雨の降る街の音",
+      "start": 168.376,
+      "end": 172.403,
+      "translations": {
+        "en": "The sound of the city in the rain,"
+      },
+      "furigana": [
+        [
+          "雨",
+          "あめ"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "降",
+          "ふ"
+        ],
+        [
+          "る",
+          null
+        ],
+        [
+          "街",
+          "まち"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "音",
+          "ね"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "雨",
+          "start": 168.376,
+          "end": 168.736
+        },
+        {
+          "text": "の",
+          "start": 168.736,
+          "end": 168.936
+        },
+        {
+          "text": "降",
+          "start": 168.936,
+          "end": 169.616
+        },
+        {
+          "text": "る",
+          "start": 169.616,
+          "end": 170.216
+        },
+        {
+          "text": "街",
+          "start": 170.216,
+          "end": 171.268
+        },
+        {
+          "text": "の",
+          "start": 171.268,
+          "end": 171.556
+        },
+        {
+          "text": "音",
+          "start": 171.556,
+          "end": 172.304
+        }
+      ]
+    },
+    {
+      "id": "gazania-36",
+      "text": "街の香り",
+      "start": 172.403,
+      "end": 175.725,
+      "translations": {
+        "en": "the scent of its streets."
+      },
+      "furigana": [
+        [
+          "街",
+          "まち"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "香",
+          "かお"
+        ],
+        [
+          "り",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "街",
+          "start": 172.403,
+          "end": 173.523
+        },
+        {
+          "text": "の",
+          "start": 173.523,
+          "end": 174.083
+        },
+        {
+          "text": "香",
+          "start": 174.083,
+          "end": 175.003
+        },
+        {
+          "text": "り",
+          "start": 175.003,
+          "end": 175.53
+        }
+      ]
+    },
+    {
+      "id": "gazania-37",
+      "text": "嗚呼 貴方の傍らは",
+      "start": 175.725,
+      "end": 178.874,
+      "translations": {
+        "en": "Ah, there by your side,"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "貴方",
+          "あなた"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "傍",
+          "かたわ"
+        ],
+        [
+          "らは",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 175.725,
+          "end": 176.502
+        },
+        {
+          "text": "貴方",
+          "start": 176.502,
+          "end": 176.981
+        },
+        {
+          "text": "の",
+          "start": 176.981,
+          "end": 177.365
+        },
+        {
+          "text": "傍",
+          "start": 177.365,
+          "end": 178.385
+        },
+        {
+          "text": "ら",
+          "start": 178.385,
+          "end": 178.465
+        },
+        {
+          "text": "は",
+          "start": 178.465,
+          "end": 178.834
+        }
+      ]
+    },
+    {
+      "id": "gazania-38",
+      "text": "未だ空いていますか",
+      "start": 178.874,
+      "end": 184.15,
+      "translations": {
+        "en": "is there still room for me?"
+      },
+      "furigana": [
+        [
+          "未",
+          "ま"
+        ],
+        [
+          "だ",
+          null
+        ],
+        [
+          "空",
+          "あ"
+        ],
+        [
+          "いていますか",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "未",
+          "start": 178.874,
+          "end": 179.094
+        },
+        {
+          "text": "だ",
+          "start": 179.094,
+          "end": 179.594
+        },
+        {
+          "text": "空",
+          "start": 179.594,
+          "end": 179.874
+        },
+        {
+          "text": "い",
+          "start": 179.874,
+          "end": 180.154
+        },
+        {
+          "text": "て",
+          "start": 180.154,
+          "end": 180.322
+        },
+        {
+          "text": "い",
+          "start": 180.322,
+          "end": 180.394
+        },
+        {
+          "text": "ま",
+          "start": 180.394,
+          "end": 180.634
+        },
+        {
+          "text": "す",
+          "start": 180.634,
+          "end": 180.814
+        },
+        {
+          "text": "か",
+          "start": 180.814,
+          "end": 183.65
+        }
+      ]
+    },
+    {
+      "id": "gazania-39",
+      "text": "風に舞う 千切れていく",
+      "start": 207.999,
+      "end": 211.466,
+      "translations": {
+        "en": "Dancing in the wind, tearing apart."
+      },
+      "furigana": [
+        [
+          "風",
+          "かぜ"
+        ],
+        [
+          "に",
+          null
+        ],
+        [
+          "舞",
+          "ま"
+        ],
+        [
+          "う ",
+          null
+        ],
+        [
+          "千切",
+          "ちぎ"
+        ],
+        [
+          "れていく",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "風",
+          "start": 207.999,
+          "end": 208.439
+        },
+        {
+          "text": "に",
+          "start": 208.439,
+          "end": 208.639
+        },
+        {
+          "text": "舞",
+          "start": 208.639,
+          "end": 209.336
+        },
+        {
+          "text": "う ",
+          "start": 209.336,
+          "end": 209.719
+        },
+        {
+          "text": "千切",
+          "start": 209.719,
+          "end": 210.179
+        },
+        {
+          "text": "れ",
+          "start": 210.179,
+          "end": 210.399
+        },
+        {
+          "text": "ていく",
+          "start": 210.399,
+          "end": 211.42
+        }
+      ]
+    },
+    {
+      "id": "gazania-40",
+      "text": "太陽が沈んでいく",
+      "start": 211.466,
+      "end": 214.911,
+      "translations": {
+        "en": "The sun is sinking."
+      },
+      "furigana": [
+        [
+          "太陽",
+          "たいよう"
+        ],
+        [
+          "が",
+          null
+        ],
+        [
+          "沈",
+          "しず"
+        ],
+        [
+          "んでいく",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "太",
+          "start": 211.466,
+          "end": 212.118
+        },
+        {
+          "text": "陽",
+          "start": 212.118,
+          "end": 212.767
+        },
+        {
+          "text": "が",
+          "start": 212.767,
+          "end": 213.147
+        },
+        {
+          "text": "沈ん",
+          "start": 213.147,
+          "end": 213.865
+        },
+        {
+          "text": "でいく",
+          "start": 213.865,
+          "end": 214.85
+        }
+      ]
+    },
+    {
+      "id": "gazania-41",
+      "text": "早く ねぇ もう一度",
+      "start": 214.911,
+      "end": 220.826,
+      "translations": {
+        "en": "Hurry, please, one more time."
+      },
+      "furigana": [
+        [
+          "早",
+          "はや"
+        ],
+        [
+          "く ねぇ もう",
+          null
+        ],
+        [
+          "一度",
+          "いちど"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "早",
+          "start": 214.911,
+          "end": 215.351
+        },
+        {
+          "text": "く ",
+          "start": 215.351,
+          "end": 216.871
+        },
+        {
+          "text": "ねぇ ",
+          "start": 216.871,
+          "end": 217.931
+        },
+        {
+          "text": "も",
+          "start": 217.931,
+          "end": 218.216
+        },
+        {
+          "text": "う",
+          "start": 218.216,
+          "end": 218.431
+        },
+        {
+          "text": "一",
+          "start": 218.431,
+          "end": 218.811
+        },
+        {
+          "text": "度",
+          "start": 218.811,
+          "end": 220.326
+        }
+      ]
+    },
+    {
+      "id": "gazania-42",
+      "text": "もう一度",
+      "start": 222.465,
+      "end": 226.44,
+      "translations": {
+        "en": "One more time."
+      },
+      "furigana": [
+        [
+          "もう",
+          null
+        ],
+        [
+          "一度",
+          "いちど"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "も",
+          "start": 222.465,
+          "end": 222.779
+        },
+        {
+          "text": "う",
+          "start": 222.779,
+          "end": 223.226
+        },
+        {
+          "text": "一",
+          "start": 223.226,
+          "end": 223.986
+        },
+        {
+          "text": "度",
+          "start": 223.986,
+          "end": 225.99
+        }
+      ]
+    },
+    {
+      "id": "gazania-43",
+      "text": "紅いガザニアが",
+      "start": 226.44,
+      "end": 231.092,
+      "translations": {
+        "en": "A red gazania"
+      },
+      "furigana": [
+        [
+          "紅",
+          "あか"
+        ],
+        [
+          "いガザニアが",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "紅",
+          "start": 226.44,
+          "end": 226.829
+        },
+        {
+          "text": "い",
+          "start": 226.829,
+          "end": 227.66
+        },
+        {
+          "text": "ガ",
+          "start": 227.66,
+          "end": 228.28
+        },
+        {
+          "text": "ザ",
+          "start": 228.28,
+          "end": 228.92
+        },
+        {
+          "text": "ニ",
+          "start": 228.92,
+          "end": 229.5
+        },
+        {
+          "text": "ア",
+          "start": 229.5,
+          "end": 230.301
+        },
+        {
+          "text": "が",
+          "start": 230.301,
+          "end": 230.79
+        }
+      ]
+    },
+    {
+      "id": "gazania-44",
+      "text": "咲いています",
+      "start": 231.092,
+      "end": 234.435,
+      "translations": {
+        "en": "is in bloom."
+      },
+      "furigana": [
+        [
+          "咲",
+          "さ"
+        ],
+        [
+          "いています",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "咲",
+          "start": 231.092,
+          "end": 231.872
+        },
+        {
+          "text": "い",
+          "start": 231.872,
+          "end": 232.392
+        },
+        {
+          "text": "て",
+          "start": 232.392,
+          "end": 232.768
+        },
+        {
+          "text": "い",
+          "start": 232.768,
+          "end": 233.472
+        },
+        {
+          "text": "ま",
+          "start": 233.472,
+          "end": 233.672
+        },
+        {
+          "text": "す",
+          "start": 233.672,
+          "end": 234.31
+        }
+      ]
+    },
+    {
+      "id": "gazania-45",
+      "text": "嗚呼 花弁に触れた",
+      "start": 234.435,
+      "end": 237.845,
+      "translations": {
+        "en": "Ah, I touched its petals,"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "花弁",
+          "はなびら"
+        ],
+        [
+          "に",
+          null
+        ],
+        [
+          "触",
+          "ふ"
+        ],
+        [
+          "れた",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 234.435,
+          "end": 235.195
+        },
+        {
+          "text": "花弁",
+          "start": 235.195,
+          "end": 236.234
+        },
+        {
+          "text": "に",
+          "start": 236.234,
+          "end": 236.917
+        },
+        {
+          "text": "触",
+          "start": 236.917,
+          "end": 237.035
+        },
+        {
+          "text": "れ",
+          "start": 237.035,
+          "end": 237.155
+        },
+        {
+          "text": "た",
+          "start": 237.155,
+          "end": 237.407
+        }
+      ]
+    },
+    {
+      "id": "gazania-46",
+      "text": "落ちない様に",
+      "start": 237.845,
+      "end": 240.729,
+      "translations": {
+        "en": "careful they wouldn’t fall."
+      },
+      "furigana": [
+        [
+          "落",
+          "お"
+        ],
+        [
+          "ちない",
+          null
+        ],
+        [
+          "様",
+          "よう"
+        ],
+        [
+          "に",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "落",
+          "start": 237.845,
+          "end": 237.986
+        },
+        {
+          "text": "ち",
+          "start": 237.986,
+          "end": 238.425
+        },
+        {
+          "text": "な",
+          "start": 238.425,
+          "end": 238.986
+        },
+        {
+          "text": "い",
+          "start": 238.986,
+          "end": 239.145
+        },
+        {
+          "text": "様",
+          "start": 239.145,
+          "end": 239.506
+        },
+        {
+          "text": "に",
+          "start": 239.506,
+          "end": 240.31
+        }
+      ]
+    },
+    {
+      "id": "gazania-47",
+      "text": "艶やかな街並み",
+      "start": 240.729,
+      "end": 244.931,
+      "translations": {
+        "en": "These dazzling city streets,"
+      },
+      "furigana": [
+        [
+          "艶",
+          "あで"
+        ],
+        [
+          "やかな",
+          null
+        ],
+        [
+          "街並",
+          "まちな"
+        ],
+        [
+          "み",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "艶",
+          "start": 240.729,
+          "end": 241.009
+        },
+        {
+          "text": "や",
+          "start": 241.009,
+          "end": 241.47
+        },
+        {
+          "text": "か",
+          "start": 241.47,
+          "end": 242.11
+        },
+        {
+          "text": "な",
+          "start": 242.11,
+          "end": 242.75
+        },
+        {
+          "text": "街",
+          "start": 242.75,
+          "end": 243.83
+        },
+        {
+          "text": "並",
+          "start": 243.83,
+          "end": 244.07
+        },
+        {
+          "text": "み",
+          "start": 244.07,
+          "end": 244.629
+        }
+      ]
+    },
+    {
+      "id": "gazania-48",
+      "text": "馴染めないまま",
+      "start": 244.931,
+      "end": 248.14,
+      "translations": {
+        "en": "and I still feel out of place."
+      },
+      "furigana": [
+        [
+          "馴染",
+          "なじ"
+        ],
+        [
+          "めないまま",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "馴染",
+          "start": 244.931,
+          "end": 246.211
+        },
+        {
+          "text": "め",
+          "start": 246.211,
+          "end": 246.631
+        },
+        {
+          "text": "な",
+          "start": 246.631,
+          "end": 246.915
+        },
+        {
+          "text": "い",
+          "start": 246.915,
+          "end": 247.291
+        },
+        {
+          "text": "ま",
+          "start": 247.291,
+          "end": 247.531
+        },
+        {
+          "text": "ま",
+          "start": 247.531,
+          "end": 247.934
+        }
+      ]
+    },
+    {
+      "id": "gazania-49",
+      "text": "嗚呼 貴方の傍らで",
+      "start": 248.14,
+      "end": 251.391,
+      "translations": {
+        "en": "Ah, here by your side,"
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "貴方",
+          "あなた"
+        ],
+        [
+          "の",
+          null
+        ],
+        [
+          "傍",
+          "かたわ"
+        ],
+        [
+          "らで",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚呼 ",
+          "start": 248.14,
+          "end": 249.1
+        },
+        {
+          "text": "貴方",
+          "start": 249.1,
+          "end": 249.709
+        },
+        {
+          "text": "の",
+          "start": 249.709,
+          "end": 249.88
+        },
+        {
+          "text": "傍",
+          "start": 249.88,
+          "end": 250.88
+        },
+        {
+          "text": "ら",
+          "start": 250.88,
+          "end": 251.029
+        },
+        {
+          "text": "で",
+          "start": 251.029,
+          "end": 251.3
+        }
+      ]
+    },
+    {
+      "id": "gazania-50",
+      "text": "唯一つ丈 一つ丈",
+      "start": 251.391,
+      "end": 255.461,
+      "translations": {
+        "en": "just one flower, only one,"
+      },
+      "furigana": [
+        [
+          "唯",
+          "ただ"
+        ],
+        [
+          "一",
+          "ひと"
+        ],
+        [
+          "つ",
+          null
+        ],
+        [
+          "丈",
+          "だけ"
+        ],
+        [
+          " ",
+          null
+        ],
+        [
+          "一",
+          "ひと"
+        ],
+        [
+          "つ",
+          null
+        ],
+        [
+          "丈",
+          "だけ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "唯",
+          "start": 251.391,
+          "end": 252.051
+        },
+        {
+          "text": "一",
+          "start": 252.051,
+          "end": 252.671
+        },
+        {
+          "text": "つ",
+          "start": 252.671,
+          "end": 252.911
+        },
+        {
+          "text": "丈 ",
+          "start": 252.911,
+          "end": 253.751
+        },
+        {
+          "text": "一",
+          "start": 253.751,
+          "end": 254.391
+        },
+        {
+          "text": "つ",
+          "start": 254.391,
+          "end": 254.631
+        },
+        {
+          "text": "丈",
+          "start": 254.631,
+          "end": 255.325
+        }
+      ]
+    },
+    {
+      "id": "gazania-51",
+      "text": "咲いて居たいわ",
+      "start": 255.461,
+      "end": 260.005,
+      "translations": {
+        "en": "I want to stay in bloom."
+      },
+      "furigana": [
+        [
+          "咲",
+          "さ"
+        ],
+        [
+          "いて",
+          null
+        ],
+        [
+          "居",
+          "い"
+        ],
+        [
+          "たいわ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "咲",
+          "start": 255.461,
+          "end": 255.841
+        },
+        {
+          "text": "い",
+          "start": 255.841,
+          "end": 256.141
+        },
+        {
+          "text": "て",
+          "start": 256.141,
+          "end": 256.285
+        },
+        {
+          "text": "居",
+          "start": 256.285,
+          "end": 256.381
+        },
+        {
+          "text": "た",
+          "start": 256.381,
+          "end": 256.661
+        },
+        {
+          "text": "い",
+          "start": 256.661,
+          "end": 256.781
+        },
+        {
+          "text": "わ",
+          "start": 256.781,
+          "end": 259.505
+        }
+      ]
+    },
+    {
+      "id": "gazania-52",
+      "text": "咲いて居たいわ",
+      "start": 262.563,
+      "end": 265.32,
+      "translations": {
+        "en": "I want to stay in bloom."
+      },
+      "furigana": [
+        [
+          "咲",
+          "さ"
+        ],
+        [
+          "いて",
+          null
+        ],
+        [
+          "居",
+          "い"
+        ],
+        [
+          "たいわ",
+          null
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "咲",
+          "start": 262.563,
+          "end": 262.963
+        },
+        {
+          "text": "い",
+          "start": 262.963,
+          "end": 263.043
+        },
+        {
+          "text": "て",
+          "start": 263.043,
+          "end": 263.183
+        },
+        {
+          "text": "居",
+          "start": 263.183,
+          "end": 263.312
+        },
+        {
+          "text": "た",
+          "start": 263.312,
+          "end": 263.563
+        },
+        {
+          "text": "い",
+          "start": 263.563,
+          "end": 263.683
+        },
+        {
+          "text": "わ",
+          "start": 263.683,
+          "end": 264.82
+        }
+      ]
+    },
+    {
+      "id": "gazania-53",
+      "text": "嗚呼",
+      "start": 265.512,
+      "end": 268.559,
+      "translations": {
+        "en": "Ah."
+      },
+      "furigana": [
+        [
+          "嗚呼",
+          "ああ"
+        ]
+      ],
+      "sweep": [
+        {
+          "text": "嗚",
+          "start": 265.512,
+          "end": 266.14
+        },
+        {
+          "text": "呼",
+          "start": 267.212,
+          "end": 268.059
+        }
+      ]
+    }
+  ]
+}
